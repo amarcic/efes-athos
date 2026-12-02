@@ -5,7 +5,7 @@
     <teiHeader>
         <fileDesc>
             <titleStmt>
-                <title>Dedicatory inscription of the door of the main church</title>
+                <title>Dedicatory inscription on the door of the main church</title>
             </titleStmt>
             <publicationStmt>
                 <authority>JGU</authority>
@@ -21,14 +21,14 @@
                     <physDesc>
                         <objectDesc>
                             <supportDesc>
-                                <support><p><material></material><objectType></objectType>On the wooden doors of the entrance to the main church</p><dimensions/></support>
+                                <support><p><rs type="execution">Engraved</rs>on a <material>wooden</material> <objectType>plaque</objectType> attached to the bottom right edge of the left <objectType>door</objectType> leading from the inner narthex to the nave of the main church. The letters are highlighted with the use of <rs type="execution">pyrography</rs>.</p><dimensions/></support>
                             </supportDesc>
                             <layoutDesc>
-                                <layout>description of text field/campus</layout>
+                                <layout>The text is inscribed on a narrow plaque with scalloped top and bottom sides. The inscription occupies the entire available surface, the first letter is tucked inside the curvature of the apex and a flower is incised at the bottom of the plaque. The top and bottom of the plaque are emphasized by incisions following the curvature and are extended upwards and downwards respectively by floral ornament.</layout>
                             </layoutDesc>
                         </objectDesc>
                         <handDesc>
-                            <handNote> <height></height>
+                            <handNote> Elaborate calligraphic majuscules with accents and breathings, several ligatures and superimposed letters, dark brown letters against ochre-colored background. Ogival epsilon and sigma, V-shaped upsilon, alpha and lamda with swash to the left, three-legged mu with sloping shoulders, nu with wavy diagonal. Dots and cross-shaped dotes are used for punctuation.<height>ca. 1,2 cm</height>
                             </handNote>
                         </handDesc>
                     </physDesc>
@@ -37,7 +37,7 @@
                             <origPlace>Place of origin</origPlace>
                             <origDate>1566/67</origDate>
                         </origin>
-                        <provenance type="found">Vatopedi, Main church
+                        <provenance type="found">Vatopedi, Main church (katholikon)
                         </provenance>
                         <provenance type="observed">Modern location(s) (if different from repository, above)
                         </provenance>
@@ -47,26 +47,27 @@
         </fileDesc>
     </teiHeader>
     <facsimile>
-        <graphic url="photograph"/>
+        <graphic url="Vat014a.jpg"><desc>General view of the inscribed plaque</desc></graphic>
     </facsimile>
     <text>
         <body>
             <div type="edition" xml:space="preserve">
                 <ab>
-                   <lb n="1"/>Ε
+                   <lb n="1"/>Ἐ
                    <lb n="2" break="no"/>τελειώθη ἡ πα
-                   <lb n="3" break="no"/>ροῦσα πυ<hi rend="ligature">λη</hi> <date from="1566-09-01" to="1567-08-31">ἐ
-                   <lb n="4" break="no"/>ν ετει <num value="7075"><hi rend="supraline">ˏζοε</hi></num></date>
-                   <lb n="5"/><hi rend="ligature">ἡγ</hi>ουμενευον
-                   <lb n="6" break="no"/>τος οἰκ<hi rend="ligature">τρ</hi><hi rend="ligature">οῦ</hi> <persName type="attested" ref="#pers16">Μα
-                   <lb n="7" break="no"/>ξίμου</persName> ·:· <num value="70">Ο</num><num value="9"><hi rend="supraline">Θ</hi></num><num value="600"><hi rend="supraline">Χ</hi></num>
-                   <lb n="8" break="no"/><num value="900"><hi rend="supraline">ϡ</hi></num><num value="5">Ε</num><num value="50"><hi rend="supraline">Ν</hi></num><num value="700"><hi rend="supraline">Ψ</hi></num><num value="90">Ϟ</num><num value="30">Λ</num><num value="600"><hi rend="supraline">Χ</hi></num>
-                   <lb n="9" break="no"/><num value="700"><hi rend="supraline">Ψ</hi></num><num value="30">Λ</num><choice><corr>Εϡ</corr><sic><num value="900"><hi rend="supraline">ϡ</hi></num><num value="5">Ε</num></sic></choice><num value="7">Ζ</num>ΟΝ
-                   <lb n="10" break="no"/><num value="80"><hi rend="supraline">Π</hi></num><num value="9"><hi rend="supraline">Θ</hi></num><num value="90"><hi rend="supraline">Ϟ</hi></num><num value="90">Ϟ</num><num value="200"><hi rend="supraline">C</hi></num><num value="9">Θ</num>ΩΘ
+                   <lb n="3" break="no"/>ρ<hi rend="ligature">οῦ</hi>σα πύ<hi rend="ligature">λη</hi> <date from="1566-09-01" to="1567-08-31">ἐ
+                   <lb n="4" break="no"/>ν ἔτει <num value="7075"><hi rend="supraline">ˏζοε΄</hi></num></date>
+                   <lb n="5"/><hi rend="ligature">ἡγ</hi>ουμενεύον
+                   <lb n="6" break="no"/>τος ο<hi rend="ligature">ἰκ</hi><hi rend="ligature">τρ</hi><hi rend="ligature">οῦ</hi> <persName type="attested" ref="#pers16"><hi rend="supraline">Μα</hi>
+                   <lb n="7" break="no"/>ξίμου</persName> ·:· <persName type="attested" ref="#pers17"><num value="70">Ο</num><num value="9"><hi rend="supraline">Θ</hi></num><num value="600"><hi rend="supraline">Χ</hi></num>
+                   <lb n="8" break="no"/><num value="900"><hi rend="supraline">ϡ</hi></num><num value="5">Ε</num><num value="50"><hi rend="supraline">Ν</hi></num><num value="700"><hi rend="supraline">Ψ</hi></num><num value="90">Ϟ</num><num value="30">Λ</num><num value="600"><hi rend="supraline">Χ</hi></num></persName>
+                   <lb n="9" break="no"/><num value="700"><hi rend="supraline">Ψ</hi></num><num value="30">Λ</num><num value="900"><hi rend="supraline">ϡ</hi></num><num value="5">Ε</num><num value="600">Χ</num><num value="600">Ξ</num><supplied reason="lost" cert="low"><num value="9">Θ</num></supplied>
+                   <lb n="10" break="no"/><num value="80"><hi rend="supraline">Π</hi></num><num value="9"><hi rend="supraline">Θ</hi></num><num value="90"><hi rend="supraline">Ϟ</hi></num><persName type="attested" ref="#pers18"><num value="90">Ϟ</num><num value="200"><hi rend="supraline">C</hi></num><num value="9">Θ</num><num value="800">Ω</num><supplied reason="lost"><num value="9">Θ</num><num value="500">Φ</num></supplied></persName>.
                 </ab>
             </div>
             <div type="apparatus">
-                <p>The second part of the inscription is encrypted and each letter is treated as a numeral. The substitution code is based on subtractions from 10 (for values 1-9, i.e., Α-Θ), 100 (for values 10-90, i.e., Ι-Ϟ), or 1000 (for values 100-900, i.e., Ρ-ϡ). Thus, the final part reads <persName type="attested" ref="#pers17">Λαυρεντίου</persName> τὸ ἔργον καὶ <persName type="attested" ref="#pers18">Ἰωάσαφ</persName></p>
+                <p>The second part of the inscription is encrypted and each letter is treated as a numeral. The substitution code is based on subtractions from 10 (for values 1 to 9, i.e., Α to Θ), 100 (for values 10 to 90, i.e., Ι to Ϟ), or 1000 (for values 100 to 900, i.e., Ρ to ϡ). Thus, the final part reads <persName type="attested" ref="#pers17">Λαυρεντίου</persName> τόρευμα καὶ <persName type="attested" ref="#pers18">Ἰωάσαφ</persName>. 
+                    line 9: Millet-Pargoire-Petit (followed by Mamaloukos and Liakos) decode ΨΛϡEXΞΘ as τὸ ἔργον (which would have been written ΨΛ ΕϡΖΛΝ according to the code); line 9: ΨΛϡEXΞO (Mamaloukos).</p>
             </div>
             <div type="translation">
                 <p>translation(s)</p>
@@ -75,7 +76,7 @@
                 <p>commentary</p>
             </div>
             <div type="bibliography">
-                <p> Liakos; Mamaloukos</p>
+                <p> Mamaloukos, Katholiko, 246; Liakos, Unpublished, 294-295.</p>
             </div>
         </body>
     </text>

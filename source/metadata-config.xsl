@@ -302,7 +302,9 @@
 
         <!-- Uncomment to add more search/filter fields: -->
         <origDate><xsl:value-of select="string-join(//tei:origDate, ', ')"/></origDate>
-        <execution><xsl:value-of select="normalize-space(//tei:rs[@type='execution'])"/></execution>
+        <execution><xsl:value-of select="normalize-space(string-join(
+                //tei:rs[@type='execution'], ', '))
+                "/></execution>
 
         <fullText><xsl:value-of select="normalize-space(string-join(
             //tei:div[@type='edition']//text(), ' '))"/></fullText>

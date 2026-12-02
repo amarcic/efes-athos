@@ -5,7 +5,7 @@
     <teiHeader>
         <fileDesc>
             <titleStmt>
-                <title>Building inscription of Stephen the Great of Moldavia</title>
+                <title>Building inscription of Stephen III the Great of Moldavia</title>
             </titleStmt>
             <publicationStmt>
                 <authority>JGU</authority>
@@ -21,14 +21,14 @@
                     <physDesc>
                         <objectDesc>
                             <supportDesc>
-                                <support><p><rs type="execution">Incised</rs> on a <material>marble</material> <objectType>slab</objectType> embedded into the north façade of the western section</p><dimensions/></support>
+                                <support><p><rs type="execution">Incised</rs> on a <material>marble</material> <objectType>slab</objectType> embedded into the main façade, to the right of the right arch, at the sprining of the arch.</p><dimensions/></support>
                             </supportDesc>
                             <layoutDesc>
-                                <layout>description of text field/campus</layout>
+                                <layout>Inscribed at the top and bottom of a square slab decorated with the image of Stephen III the Great offering the building to the Virgin and Child rendered in relief. The text occupies the top border, the top part of the center panel (above the head of Stephen), and the bottom border.</layout>
                             </layoutDesc>
                         </objectDesc>
                         <handDesc>
-                            <handNote>Majuscules <height></height>
+                            <handNote>Plain majuscules with ligatures; oval-shaped sigma and theta. The same script is used for the inscriptions IC XC MHP ΘΥ above the Virgin and Child. <height>ca. 3,8 cm</height>
                             </handNote>
                         </handDesc>
                     </physDesc>
@@ -37,7 +37,7 @@
                             <origPlace>Place of origin</origPlace>
                             <origDate>1495/96</origDate>
                         </origin>
-                        <provenance type="found">Vatopedi, Βoat dock (arsanas)
+                        <provenance type="found">Vatopedi, Βoatshed (arsanas)
                         </provenance>
                         <provenance type="observed">Modern location(s) (if different from repository, above)
                         </provenance>
@@ -47,15 +47,17 @@
         </fileDesc>
     </teiHeader>
     <facsimile>
-        <graphic url="photograph"/>
+        <graphic url="Vat1a.jpg"><desc>General view of the slab with the inscription and the relief decoration</desc></graphic>
+         <graphic url="Vat01b.jpg"><desc>Top part</desc></graphic>
+         <graphic url="Vat01c.jpg"><desc>Bottom part</desc></graphic>
     </facsimile>
     <text>
         <body>
             <div type="edition" xml:space="preserve">
                 <ab>
-                   <lb n="1"/><g ref="#crux">†</g> Ὁ εὐσεβέστατος <supplied reason="lost">αὐθέντης</supplied> <persName type="attested" ref="#pers23"><expan><abbr>Ἰω</abbr><ex>άννης</ex></expan> <hi rend="ligature">Στ</hi><supplied reason="omitted">έ</supplied>φανος</persName>
-                   <lb n="2"/><supplied reason="lost">βοε</supplied>βόδας
-                   <lb n="3"/><date from="1495-09-01" to="1496-08-31">ἔτους <num value="7004">ζδ΄</num></date> οἱγουμέν<hi rend="ligature">ου</hi> <persName type="attested" ref="'#pers13">Κυρίλ<hi rend="ligature">ου</hi></persName> <expan><abbr>οἱερομ</abbr><ex>ο</ex><abbr>ν</abbr><ex>ά</ex><abbr>χ</abbr><ex>ου</ex></expan>
+                   <lb n="1"/><g ref="#crux">†</g> Ὁ εὐσεβέστατος <supplied reason="lost">αὐθέντης</supplied> <persName type="attested" ref="#pers23"><expan><abbr>Ἰω</abbr><ex>άννης</ex></expan> <hi rend="ligature">Στ</hi>έφ<hi rend="ligature">αν</hi>ος</persName>
+                   <lb n="2"/> <term type="office" ref="of0302"><supplied reason="lost">βοε</supplied>βόδας</term>
+                   <lb n="3"/><g ref="#crux">†</g> <date from="1495-09-01" to="1496-08-31">ἔτους <num value="7004">ˏζδ΄</num></date> <term type="office" ref="of0210">οἱγ<hi rend="ligature">ου</hi>μέν<hi rend="ligature">ου</hi></term> <persName type="attested" ref="'#pers13">Κυρίλ<hi rend="ligature">ου</hi></persName> <term type="office" ref="of0303"><expan><abbr>οἱερομ</abbr><ex>ο</ex><abbr>ν</abbr><ex>ά</ex><abbr>χ</abbr><ex>ου</ex></expan></term>.
                 </ab>
             </div>
             <div type="apparatus">
@@ -68,7 +70,7 @@
                 <p>commentary</p>
             </div>
             <div type="bibliography">
-                <p>Liakos; Sinigalia; ΙΜΜΒ</p>
+                <p>Xyngopoulos, Un édifice; Sinigalia, Un relief votif; Liakos, Dedicatory, 181; Sullivan, Athonite Patronage, 11.</p>
             </div>
         </body>
     </text>

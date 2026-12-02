@@ -5,7 +5,7 @@
     <teiHeader>
         <fileDesc>
             <titleStmt>
-                <title>Building inscription of the oil cellar (docheion)</title>
+                <title>Building inscription of the oil cellar</title>
             </titleStmt>
             <publicationStmt>
                 <authority>JGU</authority>
@@ -21,15 +21,15 @@
                     <physDesc>
                         <objectDesc>
                             <supportDesc>
-                                <support><p><rs type="execution">Incised</rs> on a <material>marble</material> <objectType>slab</objectType> embedded into the wall next to the entrance</p>
-                                 <dimensions/>, etc.)</support>
+                                <support><p><rs type="execution">Incised</rs> on a <material>marble</material> <objectType>slab</objectType> embedded into the north façade, in the upper left spandrel above the arched portal.</p>
+                                 <dimensions/></support>
                             </supportDesc>
                             <layoutDesc>
-                                <layout>description of text field/campus</layout>
+                                <layout>Inscribed on a rectangular marble panel consisting of two sections: the upper part is a narrow, slightly projecting band with the text inside a double incised border; the lower part is divided into three horizontal bands of uneven height (the bottom one roughly double the height of the top two) by two parallel incised lines serving as rulings</layout>
                             </layoutDesc>
                         </objectDesc>
                         <handDesc>
-                            <handNote>Several ligatures and elements of cursive script, especially the name Ioasaph which is rendered almost like a monokondylion. The letter nu (N) takes the form of a cyrillic И<height></height>
+                            <handNote>Ornate majuscules with some accents; several ligatures and elements of miniscule and of cursive script, such as final sigma, the ligature υν, and the name Ioasaph, which is rendered almost like a monokondylion. Ogival epsilon, theta, and mu; the majuscule nu (N) takes the form of a cyrillic И <height>ca. 3,5 cm</height>
                             </handNote>
                         </handDesc>
                     </physDesc>
@@ -38,7 +38,7 @@
                             <origPlace>Place of origin</origPlace>
                             <origDate>1636/37</origDate>
                         </origin>
-                        <provenance type="found">Vatopedi, Oil Cellar (docheion)
+                        <provenance type="found">Vatopedi, Oil Cellar (docheion - ladario)
                         </provenance>
                         <provenance type="observed">Modern location(s) (if different from repository, above)
                         </provenance>
@@ -48,20 +48,23 @@
         </fileDesc>
     </teiHeader>
     <facsimile>
-        <graphic url="photograph"/>
+        <graphic url="Vat07a.jpg"><desc>General view</desc></graphic>
     </facsimile>
     <text>
         <body>
             <div type="edition" xml:space="preserve">
+                <div type="textpart" subtype="section" n="1">
                 <ab>
-                    <lb n="1"/><g ref="#crux">†</g><persName type="attested" ref="#pers7">Θεοφάνους</persName> <expan><abbr>κ</abbr><ex>αὶ</ex></expan> πρώην ἡγουμένου
-                    <lb n="2"/>διὰ συνδρομῆς <expan><abbr>κ</abbr><ex>αὶ</ex></expan> ἐπηστείμης αὐτοῦ <expan><abbr>κ</abbr><ex>αὶ</ex></expan> ἐπηκουρίας
-                    <lb n="3"/><persName type="attested" ref="#pers8">Ἰωάσαφ</persName> μοναχοῦ ἀνηγέρθη τὸ παρὼν εὐκτήρι
-                    <lb n="4" break="no"/>ον <date from="1636-09-01" to="1637-08-31">ἐν ἔτη <num value="7145"><choice><corr>ζ</corr><sic>ξ</sic></choice>ρμε</num></date>
-                </ab>
+                    <lb n="1"/><g ref="#crux">†</g><persName type="attested" ref="#pers7">Θεωφάνους</persName> καὶ <term type="office" ref="of0299">πρώην ἡγούμενος</term>.</ab>
+                </div>
+                <div type="textpart" subtype="section" n="2">
+                <ab><lb n="2"/>Δια συνδρομής <expan><abbr>κ</abbr><ex>αὶ</ex></expan> επηστείμης αυτου <expan><abbr>κ</abbr><ex>αὶ</ex></expan> επηκουρια<supplied reason="omitted">ς</supplied>
+                    <lb n="3"/><persName type="attested" ref="#pers8">Ιωασαφ</persName> <term type="office" ref="of0216"><expan><abbr>μ</abbr><ex>ονα</ex>χου</expan></term> ανηγερθη το παρων ευκτηρι
+                    <lb n="4" break="no"/>ον <date from="1636-09-01" to="1637-08-31"><choice><corr>ἐ</corr><sic>σ</sic></choice>ν ετη <num value="7145">ˏζρμε</num></date>.<persName type="attested" ref="#pers8"><expan><abbr><am><g ref="#monogram"/></am></abbr><ex cert="low">Ἰωάσαφ</ex></expan></persName></ab>
+                    </div>
             </div>
             <div type="apparatus">
-                <p>external apparatus criticus (if applicable)</p>
+                <p>line 1: ἡγουμένου (Millet-Pargoire-Petit); line 4: ξρμε (Millet-Pargoire-Petit).</p>
             </div>
             <div type="translation">
                 <p>translation(s)</p>
@@ -70,7 +73,7 @@
                 <p>commentary</p>
             </div>
             <div type="bibliography">
-                <p>ΙΜΜΒ</p>
+                <p> Smyrnakis, Agion Oros, 444.</p>
             </div>
         </body>
     </text>

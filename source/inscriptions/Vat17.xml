@@ -21,20 +21,20 @@
                     <physDesc>
                         <objectDesc>
                             <supportDesc>
-                                <support><p><material></material>On the <objectType>capitals</objectType> of the columns supporting the dome of the fountain</p><dimensions/></support>
+                                <support><p><rs type="execution">Carved (?)</rs> οn the <material>marble (?)</material> <objectType>capitals</objectType> of the columns supporting the dome of the fountain (phiale).</p><dimensions/></support>
                             </supportDesc>
                             <layoutDesc>
-                                <layout>description of text field/campus</layout>
+                                <layout>According to Barsky's drawing, each monogram was inscribed within a squarish panel.</layout>
                             </layoutDesc>
                         </objectDesc>
                         <handDesc>
-                            <handNote> <height></height>
+                            <handNote>According to Barsky's drawing, stylized majuscules; the first three monograms were cruciform, whereas the letters of the fourth (μεγάλου δομεστίκου) were combined by ligatures into a block monogram. <height></height>
                             </handNote>
                         </handDesc>
                     </physDesc>
                     <history>
                         <origin>
-                            <origPlace>Vatopedi, fountain</origPlace>
+                            <origPlace>Vatopedi, Fountain (phiale)</origPlace>
                             <origDate>second half of 14th century</origDate>
                         </origin>
                         <provenance type="found">
@@ -46,21 +46,37 @@
                 </msDesc>
             </sourceDesc>
         </fileDesc>
+        <encodingDesc>
+      <charDecl>
+        <glyph xml:id="mono_matthaiou">
+          <desc>Cruciform monogram composed of the letters Μ, Τ, Θ, and the ligature ΟΥ (Α and Ι are omitted).</desc>
+        </glyph>
+          <glyph xml:id="mono_ioannou">
+          <desc>Cruciform monogram composed of the letters Ι, Ω, Α, Ν (Ο and Υ are omitted).</desc>
+        </glyph>
+          <glyph xml:id="mono_kantakouzenou">
+          <desc>Cruciform monogram composed of the letters Κ, Ν, Κ, Ζ (Α, Τ, Ο, Υ, and H are omitted).</desc>
+        </glyph>
+          <glyph xml:id="mono_megaloudomestikou">
+          <desc>Block monogram composed of the letters Μ, Γ, Δ, Μ, Σ, Τ, Κ (Ε, Α, Λ, Ο, Υ, and Ι are omitted).</desc>
+        </glyph>
+      </charDecl>
+    </encodingDesc>
     </teiHeader>
     <facsimile>
-        <graphic url="photograph"/>
+        <graphic url="Vat017a.jpg"><desc>Drawing of the monograms (Barskij, Vtoroje, 212).</desc></graphic>
     </facsimile>
     <text>
         <body>
             <div type="edition" xml:space="preserve">
                 <div type="textpart" subtype="capital" n="1">
-                <ab><lb n="1"/><persName type="attested" ref="#pers31"><expan><abbr><am><g ref="#monogram"/></am></abbr><ex>Ματθαίου</ex></expan></persName></ab></div>
+                <ab><lb n="1"/><persName type="attested" ref="#pers31"><expan><abbr><expan><abbr><am><g ref="#mono_matthaiou"/></am></abbr><ex>Ματθαίου</ex></expan></abbr></expan></persName></ab></div>
                 <div type="textpart" subtype="capital" n="2">
-                <ab><lb n="1"/><persName type="attested" ref="#pers46"><expan><abbr><am><g ref="#monogram"/></am></abbr><ex>Ἰωάννου</ex></expan></persName></ab></div>
+                <ab><lb n="1"/><persName type="attested" ref="#pers46" role="ruler" key="John VI Kantakouzenos"><expan><abbr><am><g ref="#mono_ioannou"/></am></abbr><ex>Ἰωάννου</ex></expan></persName></ab></div>
                 <div type="textpart" subtype="capital" n="3">
-                <ab><lb n="1"/> <expan><abbr><am><g ref="#monogram"/></am></abbr><ex>Καντακουζηνοῦ</ex></expan></ab></div>
+                <ab><lb n="1"/> <expan><abbr><am><g ref="#mono_kantakouzenou"/></am></abbr><ex>Καντακουζηνοῦ</ex></expan></ab></div>
                 <div type="textpart" subtype="capital" n="4">
-                <ab><lb n="1"/><term type="office" ref="'of0244"><expan><abbr><am><g ref="#monogram"/></am></abbr><ex>Μεγάλου Δομεστίκου</ex></expan></term></ab></div>
+                <ab><lb n="1"/><term type="office" ref="'of0244"><expan><abbr><am><g ref="#mono_megaloudomestikou"/></am></abbr><ex>Μεγάλου Δομεστίκου</ex></expan></term></ab></div>
             </div>
             <div type="apparatus">
                 <p>The monograms were recorded by Vasil Grigorovich-Barsky during his trip to Athos in 1744-45. The transcription is based on the drawings that illustrate his travel account.</p>
@@ -72,7 +88,7 @@
                 <p>commentary</p>
             </div>
             <div type="bibliography">
-                <p>Mamaloukos</p>
+                <p>Mamaloukos, Katholiko, 270.</p>
             </div>
         </body>
     </text>

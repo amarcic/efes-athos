@@ -21,43 +21,43 @@
                     <physDesc>
                         <objectDesc>
                             <supportDesc>
-                                <support><p><material></material><objectType></objectType>In the outer narthex, above the door leading to the south chapel</p><dimensions/></support>
+                                <support><p><rs type="execution">Painted</rs>in the outer narthex, above the door leading to the chapel of Saint Nicholas (south of the main church).</p><dimensions/></support>
                             </supportDesc>
                             <layoutDesc>
-                                <layout>description of text field/campus</layout>
+                                <layout>Inscribed on a rectangular panel; white background, red border.</layout>
                             </layoutDesc>
                         </objectDesc>
                         <handDesc>
-                            <handNote> <height>letter-heights</height>
+                            <handNote>The 19th-century version is written in minuscule cursive script. <height></height>
                             </handNote>
                         </handDesc>
                     </physDesc>
                     <history>
                         <origin>
-                            <origPlace></origPlace>
+                            <origPlace>The exact location of the original inscription is unknown.</origPlace>
                             <origDate>1311/12</origDate>
                         </origin>
-                        <provenance type="found">Vatopedi, main church</provenance>
+                        <provenance type="found">Vatopedi, Main church (katholikon), outer narthex</provenance>
                         <provenance type="observed"></provenance>
-                        <provenance type="not-observed">Lost, attested</provenance>
+                        <provenance type="not-observed">Repainted</provenance>
                     </history>
                 </msDesc>
             </sourceDesc>
         </fileDesc>
     </teiHeader>
     <facsimile>
-        <graphic url="photograph"/>
+        <graphic url="Vat013a.jpg"><desc>General view of the repainted inscription</desc></graphic>
     </facsimile>
     <text>
         <body>
             <div type="edition" xml:space="preserve">
                 <ab>
-                   <lb n="1"/>Ἀνιστορήθη ὁ παρὼν θεῖος ναός οὗτος ἐπὶ βασιλείας <persName type="ruler" key="Andronikos II Palaiologos">Ἀνδρονίκου τοῦ ὀρθοδοξωτάτου βασιλέως 
-                   <lb n="2"/>Κομνηνοῦ τοῦ Παλαιολόγου</persName>. διὰ συνδρομῆς τοῦ ἱερομονάχου κυροῦ <persName type="attested" ref="#pers15">Ἀρσενίου </persName> <date from="1311-09-01" to="1312-08-31">ἐν ἔτει <num value="6820">ˏςωκ΄</num> ἰνδικτιῶνος <num value="10">ι</num>ης</date>.
+                   <lb n="1"/>Ἀνιστορήθη ὁ παρὼν θεῖος ναός οὗτος ἐπὶ βασιλείας <persName type="ruler" key="Andronikos II Palaiologos">Ἀνδρονίκου τοῦ ὀρθοδοξωτάτου <term type="office" ref="of0300">βασιλέως </term>
+                   <lb n="2"/>Κομνηνοῦ τοῦ Παλαιολόγου</persName>. διὰ συνδρομῆς τοῦ <term type="office" ref="of0299">ἱερομονάχου</term> κυροῦ <persName type="attested" ref="#pers15">Ἀρσενίου </persName> <date from="1311-09-01" to="1312-08-31">ἐν ἔτει <num value="6820">ˏςωκ΄</num> ἰνδικτιῶνος <num value="10">ι</num>ης</date>.
                 </ab>
             </div>
             <div type="apparatus">
-                <p>The original inscription is no longer extant. The text has been reproduced as the first part of the dedicatory inscription referring to maintenance works and repairs to the structure of the outer narthex in 1819. The reconstruction of the text is reliable, since it is also copied in manuscript Vatopedi, cod. 1037 (fol. 260r), which dates from the 18th century (i.e., before the renovation and repainting of the outer narthex) and therefore appears to transmit the text of the original inscription, although there are differences between the two versions. The transcription in the manuscript reads: Ἀνιστορήθη ὁ παρὼν ἱερὸς καὶ θεῖος ναὸς οὗτος, παρὰ τῆς βασιλείας Ἀνδρονίκου τοῦ ὀρθοδοξωτάτου Δεσπότου Κομνηνοῦ, τοῦ Παλαιολόγου, διά συνδρομῆς κυρίου Αρσενίου, ἐν ἔτει 6820, ἀπὸ δὲ τῆς ἐνσάρκου οἰκονομίας 1312, ἰνδικτιῶνος δεκάτης.</p>
+                <p>The original inscription is no longer extant. The text has been reproduced as the first part of the dedicatory inscription referring to maintenance works and repairs to the structure of the outer narthex in 1819. The reconstruction of the text is reliable, since it is also copied in manuscript Vatopedi, cod. 1037 (fol. 260r), which dates from the 18th century (i.e., before the renovation and repainting of the outer narthex) and therefore appears to transmit the text of the original inscription, although there are differences between the two versions. Here we are editing the 19th-century epigraphic version of the text without the section referring to the 1819 campaign. The transcription in the 18th-century manuscript reads: Ἀνιστορήθη ὁ παρὼν ἱερὸς καὶ θεῖος ναὸς οὗτος, παρὰ τῆς βασιλείας Ἀνδρονίκου τοῦ ὀρθοδοξωτάτου Δεσπότου Κομνηνοῦ, τοῦ Παλαιολόγου, διά συνδρομῆς κυρίου Αρσενίου, ἐν ἔτει 6820, ἀπὸ δὲ τῆς ἐνσάρκου οἰκονομίας 1312, ἰνδικτιῶνος δεκάτης.</p>
             </div>
             <div type="translation">
                 <p>translation(s)</p>
@@ -66,7 +66,7 @@
                 <p>commentary</p>
             </div>
             <div type="bibliography">
-                <p>Mamaloukos; Tsigaridas; Index, 128; IMMB</p>
+                <p>Mamaloukos, Katholiko, 257-258; Toutos and Fousteris, Eureterion, 128.</p>
             </div>
         </body>
     </text>

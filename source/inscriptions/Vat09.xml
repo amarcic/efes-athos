@@ -21,15 +21,14 @@
                     <physDesc>
                         <objectDesc>
                             <supportDesc>
-                                <support><p>On the façade<material/>
-                                    <objectType/></p><dimensions/></support>
+                                <support><p><rs type="execution">Incised</rs> on a <material>marble</material> <objectType>slab</objectType> embedded into the masonry of the façade, in the spandrel between two arches at the first-floor level.</p><dimensions/></support>
                             </supportDesc>
                             <layoutDesc>
-                                <layout>description of text field/campus</layout>
+                                <layout>Inscribed on a rectangular surface. The text occupies most of the available surface, the lower part of the slab (equivalent to ca. two lines of text) is left blank. The slab is framed by a horizontally inserted tile at the bottom and a vertically inserted tile to the right.</layout>
                             </layoutDesc>
                         </objectDesc>
                         <handDesc>
-                            <handNote>description of letters, possibly including <height></height>
+                            <handNote>Ornate majuscules with serifs and decorative finials (especially the horizontal bar of gamma), accents and breathings, ligatures (unusual ligature ος in μαΐστωρος) and uneven letters. Oval epsilon, theta, and omicron, broad omega, three-legged mu with two upward-projecting shoulders. <height>ca. 3,5 cm</height>
                             </handNote>
                         </handDesc>
                     </physDesc>
@@ -38,7 +37,7 @@
                             <origPlace>Place of origin</origPlace>
                             <origDate>March 1644</origDate>
                         </origin>
-                        <provenance type="found">Vatopedi, North section
+                        <provenance type="found">Vatopedi, Courtyard, north wing
                         </provenance>
                         <provenance type="observed">Modern location(s) (if different from repository, above)
                         </provenance>
@@ -48,18 +47,18 @@
         </fileDesc>
     </teiHeader>
     <facsimile>
-        <graphic url="photograph"/>
+        <graphic url="Vat09a.jpg"><desc>General view</desc></graphic>
     </facsimile>
     <text>
         <body>
             <div type="edition" xml:space="preserve">
                 <ab>
-                    <lb n="1"/><lb n="1"/>Ἀνηγέρθη τὸ παρὸν εὐκτήριον
-                    <lb n="2"/>παρὰ τοῦ ἐν ἱερομονάχοις <persName type="attested" ref="#pers10">Ῥωμανοῦ</persName> <expan><abbr>κ</abbr><ex>αὶ</ex></expan> κα
-                    <lb n="3" break="no"/>θηγουμένου τοῦ <placeName type="ethnic">Γαλατζιάνου</placeName> <expan><abbr>κ</abbr><ex>αὶ</ex></expan> <persName type="attested" ref="#pers11">Γρηγο
-                    <lb n="4" break="no"/>ρίου</persName> μοναχοῦ τοῦ ἐξ <placeName ref="https://pleiades.stoa.org/places/530900">Ἰωαννίνων</placeName>
-                    <lb n="5"/><expan><abbr>κ</abbr><ex>αὶ</ex></expan> <rs type="occupation">μαϊστωροῦ</rs> <persName type="attested" ref="#pers12">Νικηφόρου</persName> μοναχοῦ
-                    <lb n="6"/><date from="1644-03-01" to="1644-03-31">ἐν ἔτη <num value="7152">ˏζρνβ</num> ~ μηνὶ μαρτίῳ</date>:.
+                    <lb n="1"/><lb n="1"/><g ref="#crux">†</g> Ἀνηγέρθη τὸ παρὸν εὐκτ<hi rend="ligature">ήρ</hi>ιον
+                    <lb n="2"/>π<hi rend="ligature">αρ</hi>ὰ τ<hi rend="ligature">οῦ</hi> <term type="office" ref="of0303">ἐν ἱερομονάχοις</term> <persName type="attested" ref="#pers10">Ῥωμαν<hi rend="ligature">οῦ</hi></persName> <expan><abbr>κ</abbr><ex>αὶ</ex></expan> <term type="office" ref="of0210">κα
+                    <lb n="3" break="no"/>θηγ<hi rend="ligature">ου</hi>μέν<hi rend="ligature">ου</hi></term> τ<hi rend="ligature">οῦ</hi> <placeName type="ethnic">Γαλατζιάν<hi rend="ligature">ου</hi></placeName> <expan><abbr>κ</abbr><ex>αὶ</ex></expan> <persName type="attested" ref="#pers11">Γρηγο
+                    <lb n="4" break="no"/>ρί<hi rend="ligature">ου</hi></persName> <term type="office" ref="of0216">μοναχ<hi rend="ligature">οῦ</hi></term> τ<hi rend="ligature">οῦ</hi> ἐξ <placeName ref="https://pleiades.stoa.org/places/530900">Ἰωαννίνων</placeName>
+                    <lb n="5"/><expan><abbr>κ</abbr><ex>αὶ</ex></expan> <rs type="occupation">μαΐστωρ<hi rend="ligature">ος</hi></rs> <persName type="attested" ref="#pers12">Νικηφόρ<hi rend="ligature">ου</hi></persName> <term type="office" ref="of0216">μοναχ<hi rend="ligature">οῦ</hi></term>
+                    <lb n="6"/><date from="1644-03-01" to="1644-03-31">ἐν ἔτει <num value="7152">ˏζρνβ</num> ~ μηνὶ μαρτίῳ</date>:.
                 </ab>
             </div>
             <div type="apparatus">
@@ -72,7 +71,7 @@
                 <p>commentary</p>
             </div>
             <div type="bibliography">
-                <p>bibliography of previous editions, discussion, etc.</p>
+                <p> Smyrnakis, Agion Oros, 444.</p>
             </div>
         </body>
     </text>

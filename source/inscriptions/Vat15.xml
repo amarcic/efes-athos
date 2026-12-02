@@ -21,14 +21,14 @@
                     <physDesc>
                         <objectDesc>
                             <supportDesc>
-                                <support><p><material></material><objectType></objectType>North side of the main church, <rs type="execution">incised</rs> on the back of the <objectType>despotic throne</objectType></p><dimensions/></support>
+                                <support><p><rs type="execution">Incised</rs> on a <objectType>plaque</objectType>inserted into the back of the <material>wooden</material> <objectType>despotic throne</objectType>, towards the top of the throne, in the north side of the main church.</p><dimensions/></support>
                             </supportDesc>
                             <layoutDesc>
-                                <layout>description of text field/campus</layout>
+                                <layout>Inscribed on an elongated cartouche with lobed ends. The reddish brown of the plaque contrasts with the dark brown wood of the throne. The plaque is inserted between two panels with inlaid decoration.</layout>
                             </layoutDesc>
                         </objectDesc>
                         <handDesc>
-                            <handNote> uneven, unaligned majuscule letters with occasional minuscule (ιερ in the abbreviation for ἱερομόναχος) <height>letter-heights</height>
+                            <handNote> Uneven, unaligned majuscules with serifs and with occasional borrowings from cursive script (e.g., ιερ in the abbreviation for ἱερομόναχος), dark brown letters against reddish brown background. Nu rendered like a Cyrillic И <height>ca. 1,3 cm</height>
                             </handNote>
                         </handDesc>
                     </physDesc>
@@ -37,7 +37,7 @@
                             <origPlace>Place of origin</origPlace>
                             <origDate>1618/19</origDate>
                         </origin>
-                        <provenance type="found">Vatopedi, Main church
+                        <provenance type="found">Vatopedi, Main church (katholikon)
                         </provenance>
                         <provenance type="observed">Modern location(s) (if different from repository, above)
                         </provenance>
@@ -47,18 +47,18 @@
         </fileDesc>
     </teiHeader>
     <facsimile>
-        <graphic url="photograph"/>
+        <graphic url="Vat015a.jpg"><desc>General view of the inscribed plaque</desc></graphic>
     </facsimile>
     <text>
         <body>
             <div type="edition" xml:space="preserve">
                 <ab>
-                   <lb n="1"/><g ref="#crux">†</g> <date from="1618-09-01" to="1619-08-31">Ετ<hi rend="ligature">ου</hi>ς <num value="7127">ˏ<hi rend="supraline">ζρ</hi><hi rend="supraline">κζ</hi></num></date> ηγ<hi rend="ligature">ου</hi>με
-                   <lb n="2" break="no"/>νεύοντος <persName type="attested" ref="#pers19">Γρ<hi rend="ligature">ηγ</hi>οριου</persName> <expan><abbr>ιερ</abbr><ex>ο</ex><abbr></abbr><ex>μον</ex><abbr>άχ</abbr><ex>ου</ex></expan>
+                   <lb n="1"/><g ref="#crux">†</g> <date from="1618-09-01" to="1619-08-31">Ετ<hi rend="ligature">ου</hi>ς <num value="7127">ˏ<hi rend="supraline">ˏζρ</hi><hi rend="supraline">κζ</hi></num> - </date> ηγ<hi rend="ligature">ου</hi>με
+                   <lb n="2" break="no"/>νεύοντος <persName type="attested" ref="#pers19">Γριγοριου</persName> <expan><abbr>ιερ</abbr><ex>ο</ex><abbr></abbr><ex>μον</ex><abbr>άχ</abbr><ex>ου</ex></expan>
                 </ab>
             </div>
             <div type="apparatus">
-                <p></p>
+                <p>line 2: Γρηγορίου (Mamaloukos).</p>
             </div>
             <div type="translation">
                 <p>translation(s)</p>
@@ -67,7 +67,7 @@
                 <p>commentary</p>
             </div>
             <div type="bibliography">
-                <p> Mamaloukos</p>
+                <p> Mamaloukos, Katholiko, 247-248.</p>
             </div>
         </body>
     </text>

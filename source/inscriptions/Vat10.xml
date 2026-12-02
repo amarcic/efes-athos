@@ -5,7 +5,7 @@
     <teiHeader>
         <fileDesc>
             <titleStmt>
-                <title>Building inscription of enclosure wall</title>
+                <title>Building inscription of the gatehouse</title>
             </titleStmt>
             <publicationStmt>
                 <authority>JGU</authority>
@@ -21,14 +21,14 @@
                     <physDesc>
                         <objectDesc>
                             <supportDesc>
-                                <support><p>Close to the south part of the gatehouse</p><objectType/><dimensions/>, etc.)</support>
+                                <support><p><rs type="execution">Incised</rs> on a <material>marble</material> <objectType>slab</objectType> embedded into the north façade of the gatehouse, to the right of those entering the monastic complex.</p><objectType/><dimensions/></support>
                             </supportDesc>
                             <layoutDesc>
-                                <layout>description of text field/campus</layout>
+                                <layout>Inscribed on a rectangular slab, the incisions are filled with dark blue color. The slab is now inside a recessed opening in the wall of the 19th-century passageway, which covers the wall of the gatehouse.</layout>
                             </layoutDesc>
                         </objectDesc>
                         <handDesc>
-                            <handNote>description of letters, possibly including <height>letter-heights</height>
+                            <handNote>Majuscules rendered with wide lines, embellished with serifs; accents and breathings. Beta and rho with square bowls, alpha with swash to the left. Spaced letters without ligatures, but the letters of the word μηνὶ are linked by connecting strokes along the baseline. Dotted obelus consistently used as an ornamental stop. <height>ca. 2,2 cm</height>
                             </handNote>
                         </handDesc>
                     </physDesc>
@@ -37,7 +37,7 @@
                             <origPlace>Place of origin</origPlace>
                             <origDate>15 October 1645</origDate>
                         </origin>
-                        <provenance type="found">Vatopedi, Enclosure wall
+                        <provenance type="found">Vatopedi, Main Gate, gatehouse
                         </provenance>
                         <provenance type="observed">Modern location(s) (if different from repository, above)
                         </provenance>
@@ -47,22 +47,22 @@
         </fileDesc>
     </teiHeader>
     <facsimile>
-        <graphic url="photograph"/>
+        <graphic url="Vat10a.jpg"><desc>General view</desc></graphic>
     </facsimile>
     <text>
         <body>
             <div type="edition" xml:space="preserve">
                 <ab>
                     <lb n="1"/><g ref="#crux">†</g> Ἀνειγέρθη τὸ πα
-                    <lb n="2" break="no"/>ρ<choice><corr>ὸ</corr><sic>θ</sic></choice>ν κτήριον:~
-                    <lb n="3"/><date when-custom="1645-10-15">ἐν ἔτη <num value="7154">ζρνδ</num>:
-                    <lb n="4"/>ἐν μηνὶ ὀκτοβρί
-                    <lb n="5" break="no"/>ου ~<num value="15">ιε</num></date>÷÷.
+                    <lb n="2" break="no"/>ρ<choice><corr>ὸ</corr><sic>θ</sic></choice>ν κτήριον ÷
+                    <lb n="3"/><date when-custom="1645-10-15">ἐν ἔτη. <num value="7154">ˏζρνδ</num>:
+                    <lb n="4"/>ἐν μηνὶ ὀκτοβρ<supplied reason="undefined" evidence="previouseditor">ί</supplied>
+                    <lb n="5" break="no"/>ου ÷ <num value="15">ιε</num></date>÷÷.
                     <lb n="6"/>
                 </ab>
             </div>
             <div type="apparatus">
-                <p>l. 3: ζρνα (=1642) (Smyrnakis)</p>
+                <p>line 3: ζρνα (=1642) (Smyrnakis)</p>
             </div>
             <div type="translation">
                 <p>translation(s)</p>
@@ -71,7 +71,7 @@
                 <p>commentary</p>
             </div>
             <div type="bibliography">
-                <p>bibliography of previous editions, discussion, etc.</p>
+                <p>Smyrnakis, Agion Oros, 442.</p>
             </div>
         </body>
     </text>

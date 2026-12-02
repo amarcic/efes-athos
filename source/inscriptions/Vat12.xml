@@ -21,14 +21,14 @@
                     <physDesc>
                         <objectDesc>
                             <supportDesc>
-                                <support><p><material></material><objectType></objectType>At the center of the north façade of the western section</p><dimensions/></support>
+                                <support><p><rs type="execution">Incised</rs> on a <material>marble</material> <objectType>slab</objectType> embedded into the main façade, to the left of the right arch, at the sprining of the arch.</p><dimensions/></support>
                             </supportDesc>
                             <layoutDesc>
-                                <layout>description of text field/campus</layout>
+                                <layout>Inscribed on a squarish slab. The text occupies the entire available surface.</layout>
                             </layoutDesc>
                         </objectDesc>
                         <handDesc>
-                            <handNote> <height></height>
+                            <handNote>Slender majuscules, oval letter forms, with accents and breathings, superimposed letters. <height>ca. 2,8 cm</height>
                             </handNote>
                         </handDesc>
                     </physDesc>
@@ -37,7 +37,7 @@
                             <origPlace>Place of origin</origPlace>
                             <origDate>1671/72</origDate>
                         </origin>
-                        <provenance type="found">Vatopedi, Βoat dock (arsanas)
+                        <provenance type="found">Vatopedi, Βoatshed (arsanas)
                         </provenance>
                         <provenance type="observed">Modern location(s) (if different from repository, above)
                         </provenance>
@@ -47,21 +47,21 @@
         </fileDesc>
     </teiHeader>
     <facsimile>
-        <graphic url="photograph"/>
+       <graphic url="Vat012a.jpg"><desc>General view</desc></graphic>
     </facsimile>
     <text>
         <body>
             <div type="edition" xml:space="preserve">
                 <ab>
-                   <lb n="1"/><g ref="#crux">†</g> <date from="1671-09-01" to="1672-08-31">Ἔτους <num value="7180"><hi rend="supraline">ζρπ</hi></num></date> ἐγένετο
-                   <lb n="2"/>ὁ παρὼν ἀρσανᾶς
-                   <lb n="3"/>διὰ συνδρομῆς <expan><abbr>κ</abbr><ex>αὶ</ex></expan> ἐξόδου
-                   <lb n="4"/>τοῦ πανοσιωτάτου προηγουμένου
-                   <lb n="5"/>κὺρ <persName type="attested" ref="#pers14">Διονυσίου τοῦ Ξενιότη</persName>.
+                   <lb n="1"/><g ref="#crux">†</g> <date from="1671-09-01" to="1672-08-31">Ἔτ<hi rend="ligature">ου</hi>ς <num value="7180"><hi rend="supraline">ˏζρπ</hi></num></date> ἐγένετο
+                   <lb n="2"/>ὁ παρὼν ἀρσανὰς
+                   <lb n="3"/>διὰ συνδρο<hi rend="ligature">μῆ</hi>ς <expan><abbr>κ</abbr><ex>αὶ</ex></expan> ἐξόδ<hi rend="ligature">ου</hi>
+                   <lb n="4"/>τ<hi rend="ligature">οῦ</hi> πανοσιωτάτου <term type="office" ref="of0299">προηγ<hi rend="ligature">ου</hi>μέν<hi rend="ligature">ου</hi></term>
+                   <lb n="5"/>κὺρ <persName type="attested" ref="#pers14">Διονυσί<hi rend="ligature">ου</hi> τ<hi rend="ligature">οῦ</hi> Ξενιότη</persName>:
                 </ab>
             </div>
             <div type="apparatus">
-                <p></p>
+                <p>line 2: ἀρσανᾶς (regularized? however, a grave accent is clearly visible on the stone) (Millet-Pargoire-Petit)</p>
             </div>
             <div type="translation">
                 <p>translation(s)</p>
@@ -70,7 +70,7 @@
                 <p>commentary</p>
             </div>
             <div type="bibliography">
-                <p> ΙΜΜΒ</p>
+                <p> </p>
             </div>
         </body>
     </text>
