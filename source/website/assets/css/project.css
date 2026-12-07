@@ -38,3 +38,12 @@
     padding: 0.15rem 0.4rem;
     border-radius: 3px;
 }
+
+.textpart {
+    padding-left: 2rem;
+}
+
+.linenumber {
+    position: absolute;
+    left: 20px;
+}
