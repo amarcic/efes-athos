@@ -21,10 +21,10 @@
                     <physDesc>
                         <objectDesc>
                             <supportDesc>
-                                <support><p><material></material> Location unknown, perhaps at the <objectType>gate</objectType> </p><dimensions/></support>
+                                <support><p><material></material> Location unknown, perhaps at the old <objectType>gate</objectType>, at the Tower of Prodromos. </p><dimensions/></support>
                             </supportDesc>
                             <layoutDesc>
-                                <layout>description of text field/campus</layout>
+                                <layout></layout>
                             </layoutDesc>
                         </objectDesc>
                         <handDesc>
@@ -34,12 +34,12 @@
                     </physDesc>
                     <history>
                         <origin>
-                            <origPlace>Place of origin</origPlace>
+                            <origPlace>Possibly inscribed at the old gate (at the Tower of Prodromos).</origPlace>
                             <origDate>1643</origDate>
                         </origin>
-                        <provenance type="found">Vatopedi, Main entrance
+                        <provenance type="found">Vatopedi, Old Gate (at the Tower of Prodromos)
                         </provenance>
-                        <provenance type="observed">Modern location(s) (if different from repository, above)
+                        <provenance type="observed">Possibly seen in May 1846.
                         </provenance>
                         <provenance type="not-observed">Lost, attested</provenance>
                     </history>
@@ -58,7 +58,7 @@
                 </ab>
                 </div>
             <div type="apparatus">
-                <p>The inscription is lost; it is attested by Uspenskij, who noted that it included the date 1643</p>
+                <p>The inscription is lost; it is attested by Uspensky, who noted that it included the date 1643.</p>
             </div>
             <div type="translation">
                 <p>translation(s)</p>
@@ -67,7 +67,7 @@
                 <p>commentary</p>
             </div>
             <div type="bibliography">
-                <p>bibliography</p>
+                <p>Pervoye puteshestviye, vol. 2, 7.</p>
             </div>
     </body>
     </text>

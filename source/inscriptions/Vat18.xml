@@ -21,10 +21,10 @@
                     <physDesc>
                         <objectDesc>
                             <supportDesc>
-                                <support><p><material></material>On the <objectType>tomb</objectType> of Makarios, located behind the apse of the main church</p><dimensions/></support>
+                                <support><p><material></material>Inscribed on the <objectType>tomb</objectType> of Makarios, possibly the arcosolium once located next to the bell tower.</p><dimensions/></support>
                             </supportDesc>
                             <layoutDesc>
-                                <layout>description of text field/campus</layout>
+                                <layout></layout>
                             </layoutDesc>
                         </objectDesc>
                         <handDesc>
@@ -34,12 +34,12 @@
                     </physDesc>
                     <history>
                         <origin>
-                            <origPlace>Place of origin</origPlace>
+                            <origPlace>Possibly inscribed on the arcosolium next to the bell tower (to the east of the tower).</origPlace>
                             <origDate>Monday, 12 April 1546 (Holy Monday), indiction 4</origDate>
                         </origin>
-                        <provenance type="found">Vatopedi, courtyard
+                        <provenance type="found">Vatopedi, Courtyard (the tomb has been replaced by a small storage room).
                         </provenance>
-                        <provenance type="observed">Modern location(s) (if different from repository, above)
+                        <provenance type="observed">Last seen in the 18th century.
                         </provenance>
                         <provenance type="not-observed">Lost, attested</provenance>
                     </history>
@@ -54,11 +54,11 @@
         <body>
             <div type="edition" xml:space="preserve">
                 <ab>
-                    <lb n="1"/>Ἐκοιμήθη ὁ παναγιώτατος μητροπολίτης πρώην <placeName ref="https://pleiades.stoa.org/places/491741">Θεσσαλονίκης</placeName> κὺρ <persName type="attested" ref="#pers20">Μακάριος</persName>, ὁ διὰ τοῦ μεγάλου καὶ ἀγγελικοῦ σχήματος μετονομασθὴς <persName type="attested" ref="#pers20">Μιχαὴλ</persName> μοναχὸς, <date when-custom="1546-04-12">ἐν μηνὶ ἀπριλλίου <num value="12"><hi rend="supraline">ιβ</hi></num> ἡμέρᾳ δευτέρᾳ τῇ ἑβδομάδι τῶν βαΐων. ἐν ἔτει <num value="7054">ˏζνδ΄</num> ἰνδικτιῶνος <num value="4">δ΄</num></date>
+                    <lb n="1"/>Ἐκοιμήθη ὁ παναγιώτατος <term type="office" ref="of0214">μητροπολίτης</term> πρώην <placeName ref="https://pleiades.stoa.org/places/491741">Θεσσαλονίκης</placeName> κὺρ <persName type="attested" ref="#pers20">Μακάριος</persName>, ὁ διὰ τοῦ μεγάλου καὶ ἀγγελικοῦ σχήματος μετονομασθὴς <persName type="attested" ref="#pers20">Μιχαὴλ</persName> <term type="office" ref="of0216">μοναχὸς</term>, <date when-custom="1546-04-12">ἐν μηνὶ ἀπριλλίου <num value="12"><hi rend="supraline">ιβ</hi></num> ἡμέρᾳ δευτέρᾳ τῇ ἑβδομάδι τῶν βαΐων. ἐν ἔτει <num value="7054">ˏζνδ΄</num> ἰνδικτιῶνος <num value="4">δ΄</num></date>
                 </ab>
                 </div>
             <div type="apparatus">
-                <p>The inscription is lost; the transcription is found in the 18th-century manuscript Vatopedi 1037, fol. 28v</p>
+                <p>The inscription is lost; the transcription is found in the 18th-century manuscript Vatopedi, cod. 383, fol. 28v</p>
             </div>
             <div type="translation">
                 <p>translation(s)</p>
@@ -67,7 +67,7 @@
                 <p>commentary</p>
             </div>
             <div type="bibliography">
-                <p>bibliography</p>
+                <p>Glavinas, Makarios, 176.</p>
             </div>
     </body>
     </text>

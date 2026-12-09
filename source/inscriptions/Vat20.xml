@@ -21,7 +21,7 @@
                     <physDesc>
                         <objectDesc>
                             <supportDesc>
-                                <support><p><material></material><objectType></objectType></p><dimensions/></support>
+                                <support><p><rs type="execution">Painted</rs> on the north <objectType>wall</objectType> of the chapel.</p><dimensions/></support>
                             </supportDesc>
                             <layoutDesc>
                                 <layout>description of text field/campus</layout>
@@ -37,9 +37,9 @@
                             <origPlace>Place of origin</origPlace>
                             <origDate>1683</origDate>
                         </origin>
-                        <provenance type="found">Vatopedi, funerary chapel
+                        <provenance type="found">Vatopedi, Funerary Chapel of the Holy Apostles
                         </provenance>
-                        <provenance type="observed">Modern location(s) (if different from repository, above)
+                        <provenance type="observed">Last seen in the early 20th century.
                         </provenance>
                         <provenance type="not-observed">Lost, attested</provenance>
                     </history>
@@ -54,11 +54,11 @@
         <body>
             <div type="edition" xml:space="preserve">
                 <ab>
-                    <gap reason="lost" extent="unknown" unit="character"/><date from="1683-01-01" to="1683-12-31"><supplied reason="lost" cert="low"><num value="1683">αχπγ</num></supplied></date> <gap reason="lost" extent="unknown" unit="character"/>
+                    <supplied reason="lost" evidence="previouseditor">Ἀνακαινίσθει καὶ ἱστορήθει ὁ θεῖος οὗτος καὶ πάνσεπτος Ναὸς τῶν Ἁγίων ἐνδόξων καὶ πανευφήμων Ἀποστόλων διὰ συνδρομῆς καὶ ἐξόδου τοῦ Πανοσιωτάτου <term type="office" ref="of0299">Προηγουμένου</term> <term type="office" ref="of0303">ἐν Ἱερομονάχοις</term> καὶ πνευματικοῖς πατράσι καὶ <term type="office" ref="of0231">Σκευοφύλακος</term> τῆς Μεγάλης Λαύρας τοῦ Βατοπαιδίου κ.κ. <persName type="attested" ref="#pers21">Χριστοφόρου</persName> ἐκ χώρας Γαλατίστης ἕνεκεν ψυχικῆς σωτηρίας αὐτοῦ, Πατριαρχεύοντος <term type="office" ref="of0218">Κωνσταντινουπόλεως καὶ Οἰκουμενικοῦ Πατριάρχου</term> κ.κ. <persName type="ruler" key="Dionysios IV, patriarch of Constantinople">Διονυσίου τοῦ Καντακουζηνοῦ</persName> ἔτει σωτηρίῳ <date when-custom="1675-04-02"><num value="7183">ˏζαπγ´</num> Ἀπριλίου 2</date></supplied>
                 </ab>
                 </div>
             <div type="apparatus">
-                <p>The inscription is not preserved, but its text is incorporated in the 1841 inscription (according to Uspenskij and Smyrnakis). The original text appears to have mentioned that the chapel had been restored and decorated by <persName type="attested" ref="#pers21">Christopher (Χριστοφόρος)</persName> during the patriarchate of <persName type="ruler" key="Dionysios IV, patriarch of Constantinople">Dionysios IV</persName> (1671–1673, 1676–1679, 1682–1684, 1686–1687, 1693–1694).</p>
+                <p>The inscription is not preserved, but its text is supplied by Arkadios. According to Uspensky and Smyrnakis, the chapel was repainted in 1683, not in 1675 to which the date transmitted by Arkadios (7183) corresponds. The phrase ἔτει σωτηρίῳ which is normally used for anno Domini contradicts a date anno mundi, so it is possible that Arkadios mixed the two systems when copying the inscription. Thus, it is possible that the inscription read ˏαχπγ΄, in which case the 20th-century editor correctly transcribed the final two numerals. Alternatively, the date may have been inscribed as ˏζρϞα (7191-5508=1683) and Arkadios intended to supply the date ˏαχπγ΄ (1683) with the addition of the phrase ἔτει σωτηρίῳ.</p>
             </div>
             <div type="translation">
                 <p>translation(s)</p>
@@ -67,7 +67,7 @@
                 <p>commentary</p>
             </div>
             <div type="bibliography">
-                <p>Smyrnakis; Index, 159</p>
+                <p>Toutos and Fousteris, Eureterion, 159; Arkadios, Istoria, 293.</p>
             </div>
     </body>
     </text>

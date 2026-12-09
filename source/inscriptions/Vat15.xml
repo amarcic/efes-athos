@@ -54,7 +54,7 @@
             <div type="edition" xml:space="preserve">
                 <ab>
                    <lb n="1"/><g ref="#crux">†</g> <date from="1618-09-01" to="1619-08-31">Ετ<hi rend="ligature">ου</hi>ς <num value="7127">ˏ<hi rend="supraline">ˏζρ</hi><hi rend="supraline">κζ</hi></num> - </date> ηγ<hi rend="ligature">ου</hi>με
-                   <lb n="2" break="no"/>νεύοντος <persName type="attested" ref="#pers19">Γριγοριου</persName> <expan><abbr>ιερ</abbr><ex>ο</ex><abbr></abbr><ex>μον</ex><abbr>άχ</abbr><ex>ου</ex></expan>
+                   <lb n="2" break="no"/>νεύοντος <persName type="attested" ref="#pers19">Γριγοριου</persName> <term type="office" ref="of0299"><expan><abbr>ιερ</abbr><ex>ο</ex><abbr></abbr><ex>μον</ex><abbr>άχ</abbr><ex>ου</ex></expan></term>
                 </ab>
             </div>
             <div type="apparatus">

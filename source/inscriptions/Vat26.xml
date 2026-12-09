@@ -20,15 +20,15 @@
                     <physDesc>
                         <objectDesc>
                             <supportDesc>
-                                <support><p><rs type="execution">Painted</rs> on the <objectType>Crucifix</objectType> of the iconostasis <material></material> </p>
+                                <support><p><rs type="execution">Painted</rs> on the <material>wooden</material> <objectType>Crucifix</objectType> of the 17th-century <objectType>iconostasis</objectType>.</p>
                                   <dimensions/></support>
                             </supportDesc>
                             <layoutDesc>
-                                <layout>The text is inscribed on both sides of the figure of Christ</layout>
+                                <layout>The text is arranged in two columns flanking the figure of Christ, next to his lower legs, directly above the ground line.</layout>
                             </layoutDesc>
                         </objectDesc>
                         <handDesc>
-                            <handNote> Majuscules with occasional accents and breathings; ligatures <height></height>
+                            <handNote> Majuscules with occasional accents and breathings; ligatures. Red letters against gold background. V-shaped upsilon. <height>ca. 2 cm</height>
                             </handNote>
                         </handDesc>
                     </physDesc>
@@ -39,7 +39,7 @@
                         </origin>
                         <provenance type="found">
                         </provenance>
-                        <provenance type="observed">Now preserved in the outer narthex.
+                        <provenance type="observed">The Crucifix is now placed in the outer narthex (lite). The 17th-century iconostasis was replaced by a newer structure in 1788.
                         </provenance>
                     </history>
                 </msDesc>
@@ -47,28 +47,30 @@
         </fileDesc>
     </teiHeader>
     <facsimile>
-        <graphic url="\"/>
+        <graphic url="Vat26a.jpg"><desc>General view of the lower part of the Crucifix</desc></graphic>
+         <graphic url="Vat26b.jpg"><desc>Left part</desc></graphic>
+         <graphic url="Vat26c.jpg"><desc>Right part</desc></graphic>
     </facsimile>
     <text>
         <body>
             <div type="edition" xml:space="preserve">
                 <ab>
                    <lb n="1"/>
-                    <milestone unit="column" n="i" /><g ref="#crux">†</g> Ανιστο<milestone unit="column" n="ii" />ρίθη ὁ
+                    <milestone unit="column" n="i" /><g ref="#crux">†</g> Ανιστω<milestone unit="column" n="ii" />ρίθη ὁ
                    <lb n="2"/>
                     <milestone unit="column" n="i" /> τιμιος <milestone unit="column" n="ii" />και ζο
                    <lb n="3" break="no"/>
-                     <milestone unit="column" n="i" />ωπιός <milestone unit="column" n="ii" />σταυρος
+                     <milestone unit="column" n="i" />ωπιός <milestone unit="column" n="ii" /><hi rend="ligature">στ</hi>αυρος
                    <lb n="4"/>
                      <milestone unit="column" n="i" />υπο ε<milestone unit="column" n="ii" />ξοδ<hi rend="ligature">ου</hi> τ<hi rend="ligature">ου</hi>
                    <lb n="5"/>
-                     <milestone unit="column" n="i" />οσιωτα<milestone unit="column" n="ii" />τ<hi rend="ligature">ου</hi> ε<hi rend="ligature">ν μ</hi>ο
+                     <milestone unit="column" n="i" />οσιοτα<milestone unit="column" n="ii" />τ<hi rend="ligature">ου</hi> ε<hi rend="ligature">ν μ</hi>ο
                    <lb n="6" break="no"/>
                      <milestone unit="column" n="i" />ναχοις <milestone unit="column" n="ii" />κυρι<hi rend="ligature">ου</hi> <persName type="attested" ref="#pers25"><hi rend="ligature">Γρ</hi>ι
                    <lb n="7" break="no"/>
-                     <milestone unit="column" n="i" />γορι<hi rend="ligature">ου</hi></persName> τ<milestone unit="column" n="ii" /><supplied reason="lost">ο επικλ</supplied>ι<hi rend="ligature">ν <orig>μπ</orig></hi>α<orig>α</orig>
+                     <milestone unit="column" n="i" />γορι<hi rend="ligature">ου</hi></persName> τω<milestone unit="column" n="ii" /><supplied reason="lost">π</supplied>ηκλι<hi rend="ligature">ν <orig>μπ</orig></hi> <orig>α</orig>
                    <lb n="8"/>
-                     <milestone unit="column" n="i" /><orig>ηπαατουρχς</orig><milestone unit="column" n="ii" /> εξ <placeName ref="https://pleiades.stoa.org/places/530900">Ιωαννίνων</placeName>
+                     <milestone unit="column" n="i" /><orig>ατουρχς</orig><milestone unit="column" n="ii" /> εξ <placeName ref="https://pleiades.stoa.org/places/530900">Ιω<hi rend="ligature">αν</hi>ίνων</placeName>
                 </ab>
             </div>
             <div type="apparatus">
@@ -81,7 +83,7 @@
                 <p>commentary</p>
             </div>
             <div type="bibliography">
-                <p>Mamaloukos; Tavlakis</p>
+                <p>Tavlakis, Zografike tou palaiou templou, 229; Mamaloukos, Katholiko, 243.</p>
             </div>
         </body>
     </text>

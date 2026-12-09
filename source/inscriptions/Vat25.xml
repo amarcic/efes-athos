@@ -20,7 +20,7 @@
                     <physDesc>
                         <objectDesc>
                             <supportDesc>
-                                <support><p>Perhaps on the back wall of the (now blocked) <objectType>arcosolium niche</objectType> in the south wall of the narthex. According to Andreas Rhoby it may have originally been rendered in <material>marble</material> (perhaps a part of the <objectType>sarcophagus</objectType> not visible to modern viewers?)</p>
+                                <support><p>Possibly on the back wall of the (now blocked) <objectType>arcosolium niche</objectType> in the south wall of the narthex of the chapel of St Nicholas. According to Andreas Rhoby, it may have originally been rendered in <material>marble</material> (perhaps inscribed on a part of the <objectType>sarcophagus</objectType> not visible to modern viewers?)</p>
                                   <dimensions/></support>
                             </supportDesc>
                             <layoutDesc>
@@ -34,14 +34,14 @@
                     </physDesc>
                     <history>
                         <origin>
-                            <origPlace> Vatopedi, Chapel of Saint Nicholas (south of the main church) </origPlace>
+                            <origPlace> Vatopedi, Chapel of Saint Nicholas (on the south side of the main church) </origPlace>
                             <origDate>11th century?</origDate>
                         </origin>
-                        <provenance type="found">
+                        <provenance type="found">The repainted inscription was found on the wall blocking the tomb, above the sarcophagus front. It is now hidden by a row of wooden pews. 
                         </provenance>
                         <provenance type="observed">Modern location(s) (if different from repository, above)
                         </provenance>
-                          <provenance type="not-observed">Lost, attested</provenance>
+                          <provenance type="not-observed">Lost, repainted</provenance>
                     </history>
                 </msDesc>
             </sourceDesc>
@@ -55,24 +55,30 @@
             <div type="edition" xml:space="preserve">
                 <ab>
                     <lg met="iambic">
-                   <l n="1" met="dodecasyllable">Τύμβος μὲν ἔνθα σώματα δομητόρων</l>
-                   <l n="2" met="dodecasyllable">μονῆς καλύπτει τῆσδε, ὦ φίλε ξένε.</l>
-                   <l n="3" met="dodecasyllable">πόλος φέρει δὲ ψυχὰς ἡγιασμένας</l>
-                   <l n="4" met="dodecasyllable">ὡς ἀγαπούσας εὐπρέπειαν <persName type="divine" key="Christ">Κυρίου</persName>.</l>
+                   <l n="1" met="dodecasyllable" real="-+-+-+-+-+-+">Τύμβος μὲν ἔνθα σώματα δομητόρων</l>
+                   <l n="2" met="dodecasyllable" real="-+-+-+-+-+--">μονῆς καλύπτει τῆσδε, ὦ φίλε ξένε.</l>
+                   <l n="3" met="dodecasyllable" real="-+-+-+-+-+-+">πόλος φέρει δὲ ψυχὰς ἡγιασμένας</l>
+                   <l n="4" met="dodecasyllable" real="++-+-+-+-+-+">ὡς ἀγαπούσας εὐπρέπειαν <persName type="divine" key="Christ">Κυρίου</persName>.</l>
                        </lg>
                 </ab>
             </div>
             <div type="apparatus">
-                <p> The text is reproduced in the painted inscription on the wall blocking the arcosolium niche. This inscription was probably painted in the early 19th century. The 19th-century inscription is edited by Theocharis Pazaras, whereas the philological edition provided here follows the edition by Andreas Rhoby. We prefer the latter, since the original Byzantine version is assumed to be lost and we treat the text as a reconstruction. A. Rhoby has corrected line 4 of the 19th-century copy from ἀγαποίσας to ἀγαπούσας.</p>
+                <p> The text is reproduced in the painted inscription on the wall blocking the arcosolium niche. This inscription was probably painted in the early 19th century. The 19th-century inscription is edited by Theocharis Pazaras, whereas the philological edition provided here follows the edition by Andreas Rhoby. We prefer the latter, since the original Byzantine version is assumed to be lost and we treat the text as a reconstruction. A. Rhoby has corrected line 4 of the 19th-century copy from ἀγαποίσας (Pazaras) to ἀγαπούσας.</p>
             </div>
-            <div type="translation">
-                <p>Rhoby (English and German)</p>
+            <div type="translation" xml:lang="en">
+                <p>Lines 1-2: The tomb here covers the bodies of the builders of this monastery, o beloved stranger. (Rhoby, Inscriptional Poetry)</p>
+            </div>
+            <div type="translation" xml:lang="de">
+                <p>Das Grab hier birgt die Leiber der Erbauer 
+                      dieses Klosters, o lieber Fremder! 
+                      Der Himmel aber trägt die geheiligten Seelen, 
+                      weil sie die Herrlichkeit des Herrn lieben. (Rhoby, Epigramme 3)</p>
             </div>
             <div type="commentary">
                 <p>commentary</p>
             </div>
             <div type="bibliography">
-                <p>Rhoby, Epigramme auf Stein; Rhoby, Inscriptional poetry; Mamaloukos; Pazaras, Vatopedi; Pazaras, Sarkofagoi</p>
+                <p>Mamaloukos, Katholiko, 261-262; Pazaras, Vyzantina Glypta, 96-97; Rhoby, Epigramme 3, 180-181; Rhoby, Inscriptional Poetry, 201; Liakos, Unpublished, 303.</p>
             </div>
         </body>
     </text>

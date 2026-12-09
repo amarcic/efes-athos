@@ -39,7 +39,7 @@
                         </origin>
                         <provenance type="found">
                         </provenance>
-                        <provenance type="observed">Modern location(s) (if different from repository, above)
+                        <provenance type="observed" notBefore="1744-05-12" notAfter="1744-05-31">Last seen in May 1744.
                         </provenance>
                         <provenance type="not-observed">Lost, attested</provenance>
                     </history>

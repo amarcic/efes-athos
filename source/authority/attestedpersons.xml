@@ -100,7 +100,7 @@
                   <floruit notBefore="1677" notAfter="1678">
                      <seg xml:lang="en">1677-1678 C.E.</seg>
                   </floruit>
-                  <occupation>μητροπολίτης τῆς Λαοδικείας<rs type="offices" ref="offices.xml#of0214"/></occupation>
+                  <occupation>μητροπολίτης Λαοδικείας<rs type="offices" ref="offices.xml#of0214"/></occupation>
                   <residence>Iaşi<rs type="placeName" ref ="geography.xml#geo0333"></rs></residence>
                   <affiliation role="donor">Vatopedi<rs type="placename" ref="geography.xml#geo0342"/></affiliation>
                   <listBibl>
@@ -211,7 +211,7 @@
 
                <person xml:id="pers23">
                   <persName xml:lang="grc">Στέφανος</persName>
-                  <persName xml:lang="en">Stephen</persName>
+                  <persName xml:lang="en">Stephen III Mușat</persName>
                   <floruit notBefore="1457" notAfter="1504">
                      <seg xml:lang="en">1457-1504 C.E.</seg>
                   </floruit>
@@ -253,7 +253,7 @@
                </person>
 
                <person xml:id="ruler1">
-                  <persName xml:lang="grc">Ἀνδρόνικος Παλαιολόγος</persName>
+                  <persName xml:lang="grc">Ἀνδρόνικος Β΄ Παλαιολόγος</persName>
                   <persName xml:lang="en">Andronikos II Palaiologos </persName>
                   <idno>PLP21436</idno>
                   <floruit notBefore="1282" notAfter="1328">
@@ -311,7 +311,7 @@
 
                <person xml:id="pers18">
                   <persName xml:lang="grc">Ἰωάσαφ</persName>
-                  <persName xml:lang="en">Joseph</persName>
+                  <persName xml:lang="en">Ioasaph</persName>
                   <floruit notBefore="1566" notAfter="1567">
                      <seg xml:lang="en">1566-1567 C.E.</seg>
                   </floruit>
@@ -352,7 +352,7 @@
                </person>
 
                <person xml:id="pers31">
-                  <persName xml:lang="grc">Ματθαίος Ἰωάννης Καντακουζηνός</persName>
+                  <persName xml:lang="grc">Ματθαῖος Ἰωάννης Καντακουζηνός</persName>
                   <persName xml:lang="en">Matthew John Kantakouzenos</persName>
                   <idno>PLP10983</idno>
                   <floruit notBefore="1342" notAfter="1381">
@@ -389,7 +389,7 @@
                      <seg xml:lang="en">1546 C.E.</seg>
                   </floruit>
                   <affiliation role="monk">Vatopedi<rs type="placename" ref="geography.xml#geo0342"/></affiliation>
-                  <occupation>μητροπολίτης τῆς Θεσσαλονικῆς<rs type="offices" ref="offices.xml#of0214"/></occupation>
+                  <occupation>μητροπολίτης Θεσσαλονίκης<rs type="offices" ref="offices.xml#of0214"/></occupation>
                   <listBibl>
                      <bibl>Vat18</bibl>
                   </listBibl>
@@ -478,7 +478,7 @@
                   </floruit>
                   <occupation>μοναχός<rs type="offices" ref="offices.xml#of0216"/></occupation>
                   <occupation>ἡγούμενος<rs type="offices" ref="offices.xml#of0208"/></occupation>
-                  <affiliation role="monk">Vatopedi<rs type="placename" ref="geography.xml#geo0342"/></affiliation>
+                  <affiliation role="ktetor">Vatopedi<rs type="placename" ref="geography.xml#geo0342"/></affiliation>
                   <listBibl>
                      <bibl>Vat29</bibl>
                      <bibl>Vat30</bibl>
@@ -534,7 +534,7 @@
                </person>
               
                <person xml:id="pers35">
-                  <persName xml:lang="grc">Ματθαίος</persName>
+                  <persName xml:lang="grc">Ματθαῖος</persName>
                   <persName xml:lang="en">Matthew</persName>
                   <floruit notBefore="1640" notAfter="1640">
                      <seg xml:lang="en">10-08-1640 C.E.</seg>
@@ -561,7 +561,7 @@
                </person>
                
                <person xml:id="pers37">
-                  <persName xml:lang="grc">Αντώνιος</persName>
+                  <persName xml:lang="grc">Ἀντώνιος</persName>
                   <persName xml:lang="en">Antony</persName>
                   <floruit notBefore="1654" notAfter="1655">
                      <seg xml:lang="en">1654-1655 C.E.</seg>
@@ -594,7 +594,7 @@
                </person>
                
                <person xml:id="pers39">
-                  <persName xml:lang="grc">Ιερεμίας</persName>
+                  <persName xml:lang="grc">Ἱερεμίας</persName>
                   <persName xml:lang="en">Jeremiah</persName>
                   <floruit notBefore="1655" notAfter="1656">
                      <seg xml:lang="en">1655-1656 C.E.</seg>
@@ -614,7 +614,7 @@
                   </floruit>
                   <affiliation role="craftsman">Pantokrator<rs type="placename" ref="geography.xml#geo0343"/></affiliation> 
                   <occupation>μαΐστωρ<rs type="professions" ref="professions.xml#prf001"/></occupation>
-                  <residence>Κάφας<rs type="placename" ref="geography.xml#geo0350"/></residence>
+                  <residence>Καφφάς<rs type="placename" ref="geography.xml#geo0350"/></residence>
                   <listBibl>
                      <bibl>Pkr09</bibl>
                   </listBibl>
@@ -628,7 +628,7 @@
                   </floruit>
                   <affiliation role="craftsman">Pantokrator<rs type="placename" ref="geography.xml#geo0343"/></affiliation>
                   <occupation>μαΐστωρ<rs type="professions" ref="professions.xml#prf001"/></occupation>
-                  <residence>Κάφας<rs type="placename" ref="geography.xml#geo0350"/></residence>
+                  <residence>Καφφάς<rs type="placename" ref="geography.xml#geo0350"/></residence>
                   <listBibl>
                      <bibl>Pkr09</bibl>
                   </listBibl>
@@ -642,7 +642,7 @@
                   </floruit>
                   <affiliation role="craftsman">Pantokrator<rs type="placename" ref="geography.xml#geo0343"/></affiliation>
                   <occupation>μαΐστωρ<rs type="professions" ref="professions.xml#prf001"/></occupation>
-                  <residence>Κάφας<rs type="placename" ref="geography.xml#geo0350"/></residence>
+                  <residence>Καφφάς<rs type="placename" ref="geography.xml#geo0350"/></residence>
                   <listBibl>
                      <bibl>Pkr09</bibl>
                   </listBibl>
@@ -700,14 +700,14 @@
                   </floruit>
                   <affiliation role="monk">Stavroniketa<rs type="placename" ref="geography.xml#geo0346"/></affiliation>
                   <residence>Iaşi<rs type="placename" ref ="geography.xml#geo0333"></rs></residence>
-                  <occupation>μητροπολίτης τῆς Μολδοβλαχίας<rs type="offices" ref="offices.xml#of0214"/></occupation>
+                  <occupation>μητροπολίτης Μολδοβλαχίας<rs type="offices" ref="offices.xml#of0214"/></occupation>
                   <listBibl>
                      <bibl>Sta02</bibl>
                   </listBibl>
                </person>
 
                <person xml:id="pers48">
-                  <persName xml:lang="grc">Ἰερεμίας Α΄</persName>
+                  <persName xml:lang="grc">Ἱερεμίας Α΄</persName>
                   <persName xml:lang="en">Jeremiah I</persName>
                   <floruit notBefore="1551" notAfter="1552">
                      <seg xml:lang="en">1551-1552 C.E.</seg>
@@ -744,7 +744,7 @@
                      <seg xml:lang="en">1591-1691 C.E.</seg>
                   </floruit>
                   <affiliation role="donor">Stavroniketa<rs type="placename" ref="geography.xml#geo0346"/></affiliation>
-                  <occupation>ἄρχον<rs type="offices" ref="offices.xml#of0031"/></occupation> 
+                  <occupation>ἄρχων<rs type="offices" ref="offices.xml#of0031"/></occupation> 
                   <listBibl>
                      <bibl>Sta04</bibl>
                   </listBibl>
@@ -783,7 +783,7 @@
                
                
                <person xml:id="pers53">
-                  <persName xml:lang="grc">Συμεὼν</persName>
+                  <persName xml:lang="grc">Συμεών</persName>
                   <persName xml:lang="en">Symeon</persName>
                   <floruit notBefore="1546" notAfter="1546">
                      <seg xml:lang="en">1546 C.E.</seg>
@@ -803,7 +803,7 @@
                      <seg xml:lang="en">1546 C.E.</seg>
                   </floruit>
                   <affiliation role="donor">Stavroniketa<rs type="placename" ref="geography.xml#geo0346"/></affiliation>
-                  <occupation>μητροπολίτης Ιερισσού<rs type="offices" ref="offices.xml#of0214"/></occupation>
+                  <occupation>μητροπολίτης Ἱερισσοῦ<rs type="offices" ref="offices.xml#of0214"/></occupation>
                   <residence>Ierissos<rs type="placename" ref="geography.xml#geo0340"></rs></residence>
                   <listBibl>
                      <bibl>Sta05</bibl>
@@ -842,7 +842,7 @@
                </person>
                
                <person xml:id="pers57">
-                  <persName xml:lang="grc">Ἀλεξάνδριος Καχετίου</persName>
+                  <persName xml:lang="grc">Ἀλέξανδρος Καχετίου</persName>
                   <persName xml:lang="en">Alexander II of Kakheti</persName>
                   <persName xml:lang="Georg">ალექსანდრე</persName>
                   <floruit notBefore="1561" notAfter="1574">
@@ -875,7 +875,7 @@
                <person xml:id="pers59">
                   <persName xml:lang="grc">Παχώμιος</persName>
                   <persName xml:lang="en">Pachomios</persName>
-                  <persName xml:lang="grc">Ἰωάννης Ἀλεξάνδριος Δ΄ Λαπουσνεάνου</persName>
+                  <persName xml:lang="grc">Ἰωάννης Ἀλέξανδρος Δ΄ Λαπουσνεάνου</persName>
                   <persName xml:lang="en">John Alexander IV (Alexandru) Lăpușneanu</persName>
                   <floruit notBefore="1541" notAfter="1546">
                      <seg xml:lang="en">1541-1546 C.E.</seg>
@@ -900,7 +900,7 @@
                </person>
                
                <person xml:id="pers61">
-                  <persName xml:lang="grc">Γερμανὸς</persName>
+                  <persName xml:lang="grc">Γερμανός</persName>
                   <persName xml:lang="en">Germanos</persName>
                   <floruit notBefore="1533" notAfter="1534">
                      <seg xml:lang="en">1533-1534 C.E.</seg>
@@ -914,7 +914,7 @@
                
                <person xml:id="pers62">
                   <persName xml:lang="grc">Ἰωάσαφ</persName>
-                  <persName xml:lang="en">Joseph</persName>
+                  <persName xml:lang="en">Ioasaph</persName>
                   <floruit notBefore="1533" notAfter="1534">
                      <seg xml:lang="en">1533-1534 C.E.</seg>
                   </floruit>

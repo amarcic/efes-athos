@@ -15,7 +15,7 @@
             <sourceDesc>
                 <msDesc>
                     <msIdentifier>
-                        <repository>Vatopedi sacristy</repository>
+                        <repository>Vatopedi Sacristy</repository>
                         <idno>inventory number</idno>
                     </msIdentifier>
                     <physDesc>
@@ -25,20 +25,20 @@
                                   <dimensions/></support>
                             </supportDesc>
                             <layoutDesc>
-                                <layout>description of text field/campus</layout>
+                                <layout>Inscribed below the image of Saints Constantine and Helen holding the cross</layout>
                             </layoutDesc>
                         </objectDesc>
                         <handDesc>
-                            <handNote>imprecisely incised majuscules, the delta in the date is miniscule<height></height>
+                            <handNote>Irregular majuscules, the delta in the date is miniscule. <height>ca. 6,1 cm</height>
                             </handNote>
                         </handDesc>
                     </physDesc>
                     <history>
                         <origin>
-                            <origPlace>Chapel of Saints Constantine and Helena</origPlace>
+                            <origPlace>Possibly from the Chapel of Saints Constantine and Helena</origPlace>
                             <origDate>1415/16, indiction 9</origDate>
                         </origin>
-                        <provenance type="found"> Vatopedi, Sacristy
+                        <provenance type="found"> 
                         </provenance>
                         <provenance type="observed">Modern location(s) (if different from repository, above)
                         </provenance>
@@ -48,14 +48,14 @@
         </fileDesc>
     </teiHeader>
     <facsimile>
-        <graphic url="\"/>
+        <graphic url="Vat21a.jpg"><desc>General view of the slab</desc></graphic>
     </facsimile>
     <text>
         <body>
             <div type="edition" xml:space="preserve">
                 <ab>
-                    <lb n="1"/> <date from="1415-09-01" to="1416-08-31"><expan><abbr>ετο</abbr><ex>ς</ex></expan> <num value="6924">ˏςϡ
-                    <lb n="2" break="no"/>κδ </num><expan><ex>ἰνδικτιῶνος</ex></expan> <num value="9">θ΄</num></date>
+                    <lb n="1"/> <date from="1415-09-01" to="1416-08-31"><expan><abbr>ετο</abbr><ex>ς</ex></expan> <num value="6924">ˏϛϡ
+                    <lb n="2" break="no"/>κδ </num><expan><abbr><am><g ref="#indiction"/></am></abbr><ex>ἰνδικτιῶνος</ex></expan> <num value="9">θ΄</num></date>
                 </ab>
             </div>
             <div type="apparatus">
@@ -68,7 +68,7 @@
                 <p>commentary</p>
             </div>
             <div type="bibliography">
-                <p>Liakos</p>
+                <p>Liakos, Unpublished, 285-286.</p>
             </div>
         </body>
     </text>

@@ -14,7 +14,7 @@
             <sourceDesc>
                 <msDesc>
                     <msIdentifier>
-                        <repository>Vatopedi sacristy</repository>
+                        <repository>Vatopedi Sacristy</repository>
                         <idno>inventory number</idno>
                     </msIdentifier>
                     <physDesc>
@@ -24,20 +24,20 @@
                                   <dimensions/>, etc.)</support>
                             </supportDesc>
                             <layoutDesc>
-                                <layout>description of text field/campus</layout>
+                                <layout>Inscribed on a rectangular panel. The text occupies the entire available surface. The ΙCXC NIKA formula is written in the spaces between the arms of a leaved cross flanked by two incised rosettes in medallions.</layout>
                             </layoutDesc>
                         </objectDesc>
                         <handDesc>
-                            <handNote>imprecisely incised majuscules, occasional borrowings from minuscule<height></height>
+                            <handNote>Irregular majuscules with some accents, occasional borrowings from minuscule<height></height>
                             </handNote>
                         </handDesc>
                     </physDesc>
                     <history>
                         <origin>
-                            <origPlace> </origPlace>
+                            <origPlace>Unknown </origPlace>
                             <origDate>October 1622</origDate>
                         </origin>
-                        <provenance type="found">Vatopedi, Sacristy
+                        <provenance type="found">
                         </provenance>
                         <provenance type="observed">Modern location(s) (if different from repository, above)
                         </provenance>
@@ -47,15 +47,17 @@
         </fileDesc>
     </teiHeader>
     <facsimile>
-        <graphic url="\"/>
+        <graphic url="Vat23a.jpg"><desc>General view of the slab</desc></graphic>
     </facsimile>
     <text>
         <body>
             <div type="edition" xml:space="preserve">
                 <ab>
-                    <lb n="1"/><g ref="#crux">†</g> <date from="1622-10-01" to="1622-10-31">Ε<hi rend="ligature">τους</hi> <num value="7131"><hi rend="supraline">ζρλα</hi></num>
-                    <lb n="2"/>μινι Ωκτό
-                    <lb n="3" break="no"/>βρυως</date>
+                    <lb n="1"/> /<expan><abbr>Φ</abbr><ex>ῶς</ex></expan> <expan><abbr>Χ</abbr><ex>ριστοῦ</ex></expan> <expan><abbr>φ</abbr><ex>αίνει</ex></expan> <expan><abbr>π</abbr><ex>ᾶσι</ex></expan>/
+                    <lb n="2"/><g ref="#crux">†</g> <date from="1622-10-01" to="1622-10-31">Έ<hi rend="ligature">τους</hi> <num value="7131"><hi rend="supraline">ζρλα</hi></num>
+                    <lb n="3"/>μινι ωκτό
+                    <lb n="4" break="no"/>βρυως</date>
+                    <lb n="5"/><expan><abbr>Ἰ</abbr><ex>ησοῦ</ex><abbr>ς</abbr></expan> <expan><abbr>Χ</abbr><ex>ριστὸ</ex><abbr>ς</abbr></expan> νικᾷ
                 </ab>
             </div>
             <div type="apparatus">
@@ -68,7 +70,7 @@
                 <p>commentary</p>
             </div>
             <div type="bibliography">
-                <p>Liakos</p>
+                <p>Liakos, Unpublished, 292-293.</p>
             </div>
         </body>
     </text>
