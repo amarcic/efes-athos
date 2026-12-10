@@ -66,6 +66,9 @@
 
         <!-- re-usable $sortKey variable defined at the top of this file -->
         <sortKey><xsl:value-of select="$sortKey"/></sortKey>
+        
+        <!-- Id from previous edition of Athos inscriptions, falls back to "n.a." -->
+        <InscrAthos><xsl:value-of select="(//tei:publicationStmt/tei:idno[@type='InscrAthos'], 'n.a.')[1]"/></InscrAthos>
 
         <!-- Uncomment to add more page metadata fields:
         <origDate><xsl:value-of select="string-join(//tei:origDate, ', ')"/></origDate>

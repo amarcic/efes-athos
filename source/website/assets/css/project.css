@@ -59,3 +59,12 @@
     border-color: var(--accent);
 }
 
+.doc-subtitle {
+    color: var(--primary);
+    font-weight: 300;
+    font-size: 1.5rem;
+    margin: 0 0 1.5rem;
+    padding: 0;
+    border: none;
+}
+
