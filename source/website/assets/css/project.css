@@ -47,3 +47,15 @@
     position: absolute;
     left: 20px;
 }
+
+.doc-nav-current {
+    color: var(--accent);
+    text-decoration: none;
+    padding: 0.25rem 0.5rem;
+    border: 1px solid var(--border-color);
+    background: var(--accent-faint);
+    font-weight: 500;
+    transition: all 0.15s;
+    border-color: var(--accent);
+}
+
