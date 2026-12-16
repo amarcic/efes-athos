@@ -20,7 +20,7 @@
                     <physDesc>
                         <objectDesc>
                             <supportDesc>
-                                <support><p>On the <objectType>icon frame</objectType> (koubouklion) for the icon of the Virgin Esphagmene <material></material> </p>
+                                <support><p>On the <objectType>icon frame</objectType> (koubouklion) for the icon of the Virgin Esphagmene <material></material> </p>in the narthex of the chapel of St Demetrios
                                   <dimensions/></support>
                             </supportDesc>
                             <layoutDesc>
@@ -34,12 +34,12 @@
                     </physDesc>
                     <history>
                         <origin>
-                            <origPlace> Vatopedi, Chapel of Saint Demetrios </origPlace>
+                            <origPlace> Vatopedi, Chapel of Saint Demetrios (on the north side of the main church), narthex </origPlace>
                             <origDate></origDate>
                         </origin>
                         <provenance type="found">
                         </provenance>
-                        <provenance type="observed"></provenance>
+                        <provenance type="observed">Last seen in the 18th century</provenance>
                             <provenance type="not-observed">attested, lost</provenance>
                     </history>
                 </msDesc>
@@ -53,11 +53,11 @@
         <body>
             <div type="edition" xml:space="preserve">
                 <ab>
-                   <lb n="1"/>7189 = ἀπό δὲ <expan><abbr>Χ</abbr><ex>ριστ</ex>οῦ</expan> ἔτος <date from="1681-01-01" to="1681-08-31">1681</date>. Ἡγουμενεύοντος τοῦ πανοσιωτάτου κυρίου <persName type="attested" ref="#pers26">Σεραφείμ</persName> ἔγινε τὸ παρὸν διὰ συνδρομῆς καὶ ἐξόδου, τοῦ ὁσιωτάτου ἐν Μοναχοῖς, γέρο κυρ <persName type="attested" ref="#pers27">Ἀνθίμου τὸ ἐπίκλην Ὀζαδίνου</persName>, και γέροντος τῆς Μονῆς τοῦ βατοπαιδίου, χεὶρ δὲ <persName type="attested" ref="#pers28">Μακαρίου ἱερομονάχου, <term type="profession" ref="prf0002">ζωγράφου</term> Καλλέργη</persName>.
+                   <lb n="1"/><date notBefore="1680-09-01" notAfter="1681-08-31">7189</date> = ἀπό δὲ <expan><abbr>Χ</abbr><ex>ριστ</ex>οῦ</expan> ἔτος <date from="1681-01-01" to="1681-08-31">1681</date>. Ἡγουμενεύοντος τοῦ πανοσιωτάτου κυρίου <persName type="attested" ref="#pers26">Σεραφείμ</persName> ἔγινε τὸ παρὸν διὰ συνδρομῆς καὶ ἐξόδου, τοῦ ὁσιωτάτου <term type="office" ref="of0216">ἐν Μοναχοῖς</term>, γέρο κυρ <persName type="attested" ref="#pers27">Ἀνθίμου τὸ ἐπίκλην Ὀζαδίνου</persName>, και γέροντος τῆς Μονῆς τοῦ βατοπαιδίου, χεὶρ δὲ <persName type="attested" ref="#pers28">Μακαρίου <term type="office" ref="of0303">ἱερομονάχου</term>, <term type="profession" ref="prf0002">ζωγράφου</term> Καλλέργη</persName>.
                 </ab>
             </div>
             <div type="apparatus">
-                <p> The text is transmitted by Proskynetarion 293. The transcription offered here follows that of Ioakeim Papangelos. It appears that the phrase ἀπό δὲ Χ(ριστ)οῦ ἔτος 1681 is an addition by the scribe of the manuscript and that the inscription only included the date from Creation, 7189. In this case, the reckoning 1681 would have to be corrected to 1680/1681, since there is no indication of month or that the scribe was aware of the complete conversion formula X-5509/5508.</p>
+                <p> The text is transmitted by the 18th-century Proskynetarion, codex Vatopedi 293 (https://pinakes.irht.cnrs.fr/notices/cote/18437/). The transcription offered here follows that of Ioakeim Papangelos. It appears that the phrase ἀπό δὲ Χ(ριστ)οῦ ἔτος 1681 is an addition by the scribe of the manuscript and that the inscription only included the date from Creation, 7189. In this case, the reckoning 1681 would have to be amended to 1680/1681, since there is no indication of month or that the scribe was aware of the complete conversion formula X-5509/5508.</p>
             </div>
             <div type="translation">
                 <p></p>
@@ -66,7 +66,7 @@
                 <p>commentary</p>
             </div>
             <div type="bibliography">
-                <p>Mamaloukos, Papangelos</p>
+                <p>Papangelos, Metavyzantines toichografies, 288; Mamaloukos, Katholiko, 260-261.</p>
             </div>
         </body>
     </text>

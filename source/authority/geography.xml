@@ -261,6 +261,19 @@
                <idno type="geonames">735148</idno>
                <link target="https://www.geonames.org/735148/monastery-of-great-lavra.html"/>
             </place>
+            <place xml:id="geo0356">
+               <placeName xml:lang="grc">Θάσος</placeName>
+               <placeName xml:lang="en">Thassos</placeName>
+               <placeName xml:lang="fr">Thassos</placeName>
+               <placeName xml:lang="de">Thassos</placeName>
+               <placeName xml:lang="it">Thassos</placeName>
+               <placeName xml:lang="el">xxx</placeName>
+               <idno type="geonames">734093</idno>
+               <link target="https://www.geonames.org/734093/thassos-island.html"/>
+            </place>
+          
+          
+          
          </listPlace>
       </body>
    </text>

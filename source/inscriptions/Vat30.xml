@@ -20,15 +20,15 @@
                     <physDesc>
                         <objectDesc>
                             <supportDesc>
-                                <support><p><rs type="execution">Painted</rs> on the <material></material> <objectType>dome cornice</objectType> in the main church.</p>
+                                <support><p><rs type="execution">Painted</rs> on the <material>marble</material> <objectType>dome cornice</objectType> in the main church.</p>
                                   <dimensions/></support>
                             </supportDesc>
                             <layoutDesc>
-                                <layout> The inscription begins in the west part of the dome, continues clockwise, and terminates in the south</layout>
+                                <layout> Inscribed on the concave surface of the cornice. The text begins in the west part of the dome, above the image of the Hagion Keramion, continues clockwise, and terminates in the southwest above the figure of St Mark.</layout>
                             </layoutDesc>
                         </objectDesc>
                         <handDesc>
-                            <handNote> Upright slender majuscules with occasional serifs <height></height>
+                            <handNote> Upright slender majuscules with occasional serifs, white letters against blue background; oval-shaped epsilon, sigma, and omicron, kappa with symmetrically curved arm and leg, V-shaped upsilon, nu and mu with pronounced serifs, mu with heart-shaped ornament at the center vertex, epsilon and tau with drooping beaks and serifs. <height></height>
                             </handNote>
                         </handDesc>
                     </physDesc>
@@ -37,7 +37,7 @@
                             <origPlace> Vatopedi, Main church </origPlace>
                             <origDate>Second half of 11th century</origDate>
                         </origin>
-                        <provenance type="found">Vatopedi, Main church
+                        <provenance type="found">Vatopedi, Main church (katholikon), nave
                         </provenance>
                         <provenance type="observed">
                         </provenance>
@@ -47,21 +47,23 @@
         </fileDesc>
     </teiHeader>
     <facsimile>
-        <graphic url="Vat30a.jpg"><desc>Detail 1</desc></graphic>         
-        <graphic url="Vat30b.jpg"><desc>Detail 2</desc></graphic>
-		<graphic url="Vat30c.jpg"><desc>Detail 3</desc></graphic>
-		<graphic url="Vat30d.jpg"><desc>Detail 4</desc></graphic>
-		<graphic url="Vat30e.jpg"><desc>Detail 5</desc></graphic>
+        <graphic url="Vat30a.jpg"><desc>General view of the dome and the cornice</desc></graphic>         
+        <graphic url="Vat30b.jpg"><desc>Detail 1 (beginning of extant part)</desc></graphic>
+        <graphic url="Vat30c.jpg"><desc>Detail 2</desc></graphic>
+        <graphic url="Vat30d.jpg"><desc>Detail 3</desc></graphic>
+        <graphic url="Vat30e.jpg"><desc>Detail 4</desc></graphic>
+        <graphic url="Vat30f.jpg"><desc>Detail 5 (end of inscription)</desc></graphic>
     </facsimile>
     <text>
         <body>
             <div type="edition" xml:space="preserve">
                 <ab>
-                  <lb n="1"/><supplied reason="lost">ἐγὼ ἐστερέωσα τοὺς στύλους αὐ</supplied>τῆς καὶ <supplied reason="lost">εἰς τὸν αἰῶνα οὐ</supplied> σαλευθήσεται <gap reason="lost" extent="unknown" unit="character"/>ῳ ἐθεμελίωτο δὲ ὁ τοιοῦτος νεός ὑπὸ <persName type="attested" ref="#pers30">Ἀθανασίου</persName> τοῦ ὁσιοτάτου.
+                  <lb n="1"/>τεθεμελίωτο δὲ ὁ τοιοῦτος νεὸς ὑπὸ <persName type="attested" ref="#pers30">Ἀθανασίου</persName> τ<hi rend="ligature">οῦ</hi> ὁσιοτάτου <gap reason="lost" extent="unknown" unit="character"/> καὶ οὐ σαλευθήσεται <gap reason="lost" extent="unknown" unit="character"/> 
+<gap reason="lost" quantity="7" unit="character" precision="low"/> <orig>μ</orig> <gap reason="lost" quantity="2" unit="character"/>τωι:
                 </ab>
             </div>
             <div type="apparatus">
-                <p> </p>
+                <p>Reading proposed by Liakos: [ἐγὼ ἐστερέωσα τοὺς στύλους αὐ]τῆς καὶ [εἰς τὸν αἰῶνα οὐ] σαλευθήσεται [---]ῳ ἐθεμελίωτο δὲ ὁ τοιοῦτος νεός ὑπὸ Ἀθανασίου τοῦ ὁσιοτάτου.</p>
             </div>
             <div type="translation">
                 <p></p>
@@ -70,7 +72,7 @@
                 <p>commentary</p>
             </div>
             <div type="bibliography">
-                <p>Liakos, Unexpected</p>
+                <p>Liakos, Unexpected.</p>
             </div>
         </body>
     </text>

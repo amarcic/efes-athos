@@ -14,32 +14,32 @@
             <sourceDesc>
                 <msDesc>
                     <msIdentifier>
-                        <repository></repository>
+                        <repository>Vatopedi, New Sacristy</repository>
                         <idno>inventory number</idno>
                     </msIdentifier>
                     <physDesc>
                         <objectDesc>
                             <supportDesc>
-                                <support><p><rs type="execution">Incised</rs> on a <material>lead</material> plaque attached to the <objectType>sarcophagus</objectType> of the founders' tomb in the inner narthex (against the south wall).</p>
+                                <support><p><rs type="execution">Incised</rs> on a <material>lead</material> <objectType>plaque</objectType> attached to the <objectType>sarcophagus</objectType> of the founders' tomb in the inner narthex (against the south wall).</p>
                                   <dimensions/></support>
                             </supportDesc>
                             <layoutDesc>
-                                <layout></layout>
+                                <layout>The text occupies the entire surface of the plaque.</layout>
                             </layoutDesc>
                         </objectDesc>
                         <handDesc>
-                            <handNote> Majuscules <height></height>
+                            <handNote> Plain majuscules, mu with U-shaped middle section <height>ca. 0,6 cm</height>
                             </handNote>
                         </handDesc>
                     </physDesc>
                     <history>
                         <origin>
-                            <origPlace> Vatopedi, Main church </origPlace>
+                            <origPlace> Vatopedi, Main church (katholikon), inner narthex (mesonyktikon) </origPlace>
                             <origDate>Second half of 11th century</origDate>
                         </origin>
-                        <provenance type="found">Vatopedi, Main church
+                        <provenance type="found">
                         </provenance>
-                        <provenance type="observed">
+                        <provenance type="observed">Found in the 1990s during archeological research into the tomb.
                         </provenance>
                     </history>
                 </msDesc>
@@ -47,14 +47,14 @@
         </fileDesc>
     </teiHeader>
     <facsimile>
-        <graphic url="\"/>
+        <graphic url="Vat29a.jpg"><desc>General view of the plaque</desc></graphic>
     </facsimile>
     <text>
         <body>
             <div type="edition" xml:space="preserve">
                 <ab>
-                  <lb n="1"/><g ref="#crux">†</g> <persName type="attested" ref="#pers30">Ἀθανάσιος</persName>  <expan><abbr>μο</abbr><ex>να</ex><abbr>χ</abbr><ex>ὸς</ex></expan> κὲ ἡγ<hi rend="ligature">ού</hi>μενος τ<hi rend="ligature">οῦ</hi> Β<supplied reason="lost">ατοπεδίου</supplied><gap reason="lost" extent="unknown" unit="character"/> <supplied reason="lost">ἐν</supplied>
-                  <lb n="2" break="no"/>τολὴν ἔχετε ἀπὸ <expan><abbr>π</abbr><ex>ατ</ex><abbr>ρ</abbr><ex>ὸ</ex></expan>ς ἐμ<hi rend="ligature">οῦ</hi> κ<supplied reason="lost">ἀ</supplied>
+                  <lb n="1"/><g ref="#crux">†</g> <persName type="attested" ref="#pers30">Ἀθανάσιος</persName>  <term type="office" ref="of0216"><expan><abbr>μο</abbr><ex>να</ex><abbr>χ</abbr><ex>ὸς</ex></expan></term> κὲ <term type="office" ref="of0210">ἡγ<hi rend="ligature">ού</hi>μενος</term> τ<hi rend="ligature">οῦ</hi> Β<supplied reason="lost">ατοπεδίου</supplied><gap reason="lost" extent="unknown" unit="character"/> <supplied reason="lost">ἐν</supplied>
+                  <lb n="2" break="no"/>τολὴν ἔχετε ἀπὸ <hi rend="supraline"><expan><abbr>π</abbr><ex>ατ</ex><abbr>ρ</abbr><ex>ὸ</ex></expan>ς</hi> ἐμ<hi rend="ligature">οῦ</hi> κ<supplied reason="lost">ἀ</supplied>
                   <lb n="3" break="no"/>μ<hi rend="ligature">οῦ</hi> τοῦ ταπιν<hi rend="ligature">οῦ</hi> <persName type="attested" ref="#pers30">Ἀθανασί<hi rend="ligature">ου</hi></persName> <hi rend="ligature">ἣν</hi> <gap reason="lost" extent="unknown" unit="character"/>
                   <lb n="4"/>τὸν τάφον τὸν καλοτηρά<supplied reason="lost">μενον</supplied><gap reason="lost" extent="unknown" unit="character"/>
                   <lb n="5"/><supplied reason="lost">καὶ</supplied> εἴ της πονη<supplied reason="lost">ρῶς</supplied><gap reason="lost" extent="unknown" unit="character"/>
@@ -73,7 +73,7 @@
                 <p>commentary</p>
             </div>
             <div type="bibliography">
-                <p>Mamaloukos, Katholiko; Pazaras, Tafos; Pazaras, Glypta</p>
+                <p>Pazaras, Tafos, 412; Mamaloukos, Katholiko, 253-254. </p>
             </div>
         </body>
     </text>

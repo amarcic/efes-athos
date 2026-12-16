@@ -20,15 +20,15 @@
                     <physDesc>
                         <objectDesc>
                             <supportDesc>
-                                <support><p><rs type="execution">Incised</rs> on a <material>marble</material> disk embedded into the west facade (above the portico, between the second and third arches) of the main church<objectType></objectType> </p>
+                                <support><p><rs type="execution">Incised</rs> on a <material>marble</material> <objectType>disk</objectType> embedded into the west façade (above the portico, between the second and third arches from the left) of the main church </p>
                                   <dimensions/></support>
                             </supportDesc>
                             <layoutDesc>
-                                <layout>The text occupies the spaces between the arms of the cross</layout>
+                                <layout>The text occupies the spaces between the arms of the relief cross, reading continuously from left to right and top to bottom, bridging both the vertical and horizontal arms of the cross. The braided border of the disk resembles a wreath.</layout>
                             </layoutDesc>
                         </objectDesc>
                         <handDesc>
-                            <handNote> Majuscules contaminated with minsucule letters; occasional accents; ligatures <height></height>
+                            <handNote> Refined squarish majuscules contaminated with minsucule letters (e.g., the letter nu); occasional accents; ligatures. Broken-bar alpha, rectangular sigma and epsilon, upright omega, angular theta. <height></height>
                             </handNote>
                         </handDesc>
                     </physDesc>
@@ -47,26 +47,26 @@
         </fileDesc>
     </teiHeader>
     <facsimile>
-        <graphic url="\"/>
+         <graphic url="Vat28a.jpg"><desc>General view of the disk</desc></graphic>
     </facsimile>
     <text>
         <body>
             <div type="edition" xml:space="preserve">
                 <ab>
                   <lb n="1"/>
-                        <milestone unit="column" n="i" />Ἀνεκε<milestone unit="column" n="ii" /><hi rend="ligature">νήσ</hi>θη
+                        <milestone unit="quadrant" n="i" />Ἀνεκε<milestone unit="quadrant" n="ii" /><hi rend="ligature">νήσ</hi>θη
                    <lb n="2"/>
-                        <milestone unit="column" n="i" />ἡ <hi rend="ligature">τρ</hi>ά<hi rend="ligature">πε</hi><milestone unit="column" n="ii" />ζα <date from="1319-09-01" to="1320-08-31">ἐν
+                        <milestone unit="quadrant" n="i" />ἡ <hi rend="ligature">τρ</hi>ά<hi rend="ligature">πε</hi><milestone unit="quadrant" n="ii" />ζα <date from="1319-09-01" to="1320-08-31">ἐν
                    <lb n="3"/>
-                        <milestone unit="column" n="iii" />ἔτει <num value="6828">ˏς<milestone unit="column" n="iv" />ωκη΄</num>
+                        <milestone unit="quadrant" n="iii" /><hi rend="ligature">ἔτ</hi>ει <num value="6828"><hi rend="supraline">ˏϛ</hi><milestone unit="quadrant" n="iv" /><hi rend="supraline">ωκη΄</hi></num>
                    <lb n="4"/>
-                        <milestone unit="column" n="iii" /><expan><ex>ἰνδικτιώνος</ex></expan> <num value="3">γ</num> </date><expan><abbr>ἐπησ<milestone unit="column" n="iv" />τατοῦντο</abbr><ex>ς</ex></expan>
+                        <milestone unit="quadrant" n="iii" /><am><g ref="#indiction"/></am><expan><ex>ἰνδικτιώνος</ex></expan> <num value="3"><hi rend="supraline">γ</hi></num> </date><expan><abbr>ἐπησ<milestone unit="quadrant" n="iv" />τατοῦντο</abbr><ex>ς</ex></expan>
                    <lb n="5"/>
-                        <milestone unit="column" n="iii" />τοῦ <expan><abbr>ἱερο</abbr><ex>μονά</ex><abbr>χ</abbr><ex>ου</ex></expan> <milestone unit="column" n="iv" />κυρ<hi rend="ligature">οῦ</hi> <persName type="attested" ref="#pers29"><expan><abbr>Ν</abbr><ex>ή</ex><abbr>φ</abbr><ex>ω</ex><abbr>ν</abbr><ex>ο</ex>ς</expan></persName>
+                        <milestone unit="quadrant" n="iii" />τοῦ <expan><abbr>ἱερο</abbr><ex>μον</ex><abbr>άχ</abbr><ex>ου</ex></expan> <milestone unit="quadrant" n="iv" />κυρ<hi rend="ligature">οῦ</hi> <persName type="attested" ref="#pers29"><expan><abbr><hi rend="ligature">Νήφ</hi></abbr><ex>ω</ex><abbr>ν</abbr><ex>ο</ex>ς</expan></persName>
                    <lb n="6"/>
-                        <milestone unit="column" n="iii" /><expan><abbr>κ</abbr><ex>αὶ</ex></expan> τὸ ἐλε<milestone unit="column" n="iv" /><hi rend="ligature">τρ</hi>ιβίον
+                        <milestone unit="quadrant" n="iii" /><expan><abbr>κ</abbr><ex>αὶ</ex></expan> τὸ ἐλε<milestone unit="quadrant" n="iv" /><hi rend="ligature">τρ</hi>ιβίον
                    <lb n="7"/>
-                        <milestone unit="column" n="iii" /><gap reason="illegible"/> <milestone unit="column" n="iv" /><gap reason="illegible"/>
+                        <milestone unit="quadrant" n="iii" /><gap reason="illegible"/> <milestone unit="quadrant" n="iv" /><gap reason="illegible"/>
                 </ab>
             </div>
             <div type="apparatus">
@@ -79,7 +79,7 @@
                 <p>commentary</p>
             </div>
             <div type="bibliography">
-                <p>Mamaloukos, Katholiko; Mamaloukos, Buildings</p>
+                <p>Mamaloukos, Buildings, 119; Mamaloukos, Katholiko, 266-267.</p>
             </div>
         </body>
     </text>
